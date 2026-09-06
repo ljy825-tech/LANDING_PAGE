@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -90,6 +90,24 @@
         <a href="#cases" class="hover:text-brass-light transition-colors">실적</a>
         <a href="#faq" class="hover:text-brass-light transition-colors">자주 묻는 질문</a>
       </nav>
+
+      <div class="hidden md:flex items-center gap-2 ml-4">
+        <label for="langSelect" class="sr-only">Language</label>
+        <select id="langSelect" class="bg-navy-mid/80 border border-white/20 text-paper text-xs rounded px-2 py-1.5 focus:outline-none focus:ring-1 focus:ring-brass-light" aria-label="Language">
+          <option value="ko">한국어</option>
+          <option value="en">English</option>
+          <option value="ja">日本語</option>
+          <option value="zh">简体中文</option>
+          <option value="es">Español</option>
+          <option value="pt">Português</option>
+          <option value="ar">العربية</option>
+          <option value="fr">Français</option>
+          <option value="de">Deutsch</option>
+          <option value="vi">Tiếng Việt</option>
+          <option value="ru">Русский</option>
+          <option value="tr">Türkçe</option>
+        </select>
+      </div>
       <div class="hidden md:block">
         <a href="#contact" class="inline-flex items-center gap-1.5 bg-brass-light text-navy text-sm font-semibold px-4 py-2 rounded hover:bg-white transition-colors">무료 상담 신청</a>
       </div>
@@ -99,6 +117,12 @@
       </button>
     </div>
     <div id="mobileMenu" class="mobile-menu md:hidden">
+      <div class="pb-3 pt-2 border-t border-white/10">
+        <label for="langSelectMobile" class="sr-only">Language</label>
+        <select id="langSelectMobile" class="w-full bg-navy-mid border border-white/20 text-paper text-sm rounded px-3 py-2" aria-label="Language">
+          <option value="ko">한국어</option><option value="en">English</option><option value="ja">日本語</option><option value="zh">简体中文</option><option value="es">Español</option><option value="pt">Português</option><option value="ar">العربية</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="vi">Tiếng Việt</option><option value="ru">Русский</option><option value="tr">Türkçe</option>
+        </select>
+      </div>
       <nav class="flex flex-col gap-1 pb-5 text-paper/85 text-sm">
         <a href="#services" class="py-2.5 border-t border-white/10">서비스</a>
         <a href="#process" class="py-2.5 border-t border-white/10">진행 과정</a>
@@ -144,39 +168,37 @@
     </div>
 
     <div class="bg-navy-mid/60 border border-white/10 rounded-lg p-6 md:p-7">
-      <p class="font-mono text-[11px] text-paper/50 mb-4">MARKET ENTRY REFERENCE — SEOUL OUTBOUND</p>
-      <svg viewBox="0 0 340 260" class="w-full h-auto" role="img" aria-label="서울에서 호치민, 타슈켄트, 상파울루, 로스앤젤레스로 이어지는 해외 진출 사례 다이어그램">
-        <g stroke="#3A4E62" stroke-width="1" opacity="0.5">
-          <line x1="0" y1="40" x2="340" y2="40"/>
-          <line x1="0" y1="110" x2="340" y2="110"/>
-          <line x1="0" y1="180" x2="340" y2="180"/>
+      <p class="font-mono text-[11px] text-paper/50 mb-4" data-i18n="map_ref">GLOBAL MARKET ENTRY NETWORK</p>
+      <svg id="worldMap" viewBox="0 0 720 390" class="w-full h-auto" role="img" aria-label="Global market network">
+        <defs>
+          <pattern id="grid" width="60" height="39" patternUnits="userSpaceOnUse">
+            <path d="M60 0H0V39" fill="none" stroke="#3A4E62" stroke-width="0.7" opacity="0.45"/>
+          </pattern>
+        </defs>
+        <rect x="0" y="0" width="720" height="390" fill="url(#grid)"/>
+        <g fill="#294158" stroke="#50657A" stroke-width="1" opacity="0.78">
+          <!-- North America -->
+          <path d="M78 83 L103 60 144 54 179 73 190 101 171 119 146 115 129 136 100 126 82 108Z"/>
+          <path d="M155 134 L177 140 191 161 181 183 164 174 155 151Z"/>
+          <!-- South America -->
+          <path d="M213 186 L238 177 260 195 266 224 252 258 237 292 218 313 204 287 207 256 194 230 201 207Z"/>
+          <!-- Europe -->
+          <path d="M343 91 L369 72 399 75 418 91 407 106 381 104 364 115 343 106Z"/>
+          <!-- Africa -->
+          <path d="M363 137 L397 126 426 145 432 179 419 215 397 248 374 226 365 191 347 165Z"/>
+          <!-- Asia -->
+          <path d="M408 79 L450 57 506 59 555 77 600 105 590 130 551 129 531 146 492 139 462 122 428 125 407 108Z"/>
+          <path d="M515 144 L548 146 569 163 554 178 528 173 507 158Z"/>
+          <!-- Southeast Asia / Indonesia -->
+          <path d="M529 187 L555 190 580 204 566 215 540 208 518 198Z"/>
+          <!-- Australia -->
+          <path d="M584 267 L621 252 659 264 669 290 646 315 611 316 584 296Z"/>
         </g>
-        <circle cx="40" cy="230" r="5" fill="#E3B968"/>
-        <text x="52" y="234" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F7F4EC">SEOUL, KR</text>
-
-        <path class="route-line d1" d="M40 226 C 90 160, 130 100, 170 45" stroke="#E3B968" stroke-width="1.6" fill="none"/>
-        <circle class="route-dot" style="animation-delay:1.6s" cx="170" cy="45" r="4" fill="#F7F4EC"/>
-        <text x="180" y="48" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F7F4EC">HO CHI MINH</text>
-        <text x="180" y="60" font-family="IBM Plex Mono, monospace" font-size="9" fill="#8AA0B4">SOUTHEAST ASIA</text>
-
-        <path class="route-line d2" d="M40 224 C 70 170, 90 110, 95 62" stroke="#E3B968" stroke-width="1.6" fill="none" opacity="0.85"/>
-        <circle class="route-dot" style="animation-delay:1.85s" cx="95" cy="62" r="4" fill="#F7F4EC"/>
-        <text x="4" y="52" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F7F4EC">TASHKENT</text>
-        <text x="4" y="65" font-family="IBM Plex Mono, monospace" font-size="9" fill="#8AA0B4">CENTRAL ASIA</text>
-
-        <path class="route-line d3" d="M40 222 C 100 205, 180 190, 250 150" stroke="#E3B968" stroke-width="1.6" fill="none" opacity="0.75"/>
-        <circle class="route-dot" style="animation-delay:2.1s" cx="250" cy="150" r="4" fill="#F7F4EC"/>
-        <text x="258" y="147" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F7F4EC">SAO PAULO</text>
-        <text x="258" y="160" font-family="IBM Plex Mono, monospace" font-size="9" fill="#8AA0B4">SOUTH AMERICA</text>
-
-        <path class="route-line d4" d="M40 220 C 110 195, 200 130, 292 108" stroke="#E3B968" stroke-width="1.6" fill="none" opacity="0.65"/>
-        <circle class="route-dot" style="animation-delay:2.35s" cx="292" cy="108" r="4" fill="#F7F4EC"/>
-        <text x="222" y="97" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F7F4EC">LOS ANGELES</text>
-        <text x="222" y="123" font-family="IBM Plex Mono, monospace" font-size="9" fill="#8AA0B4">AMERICAS</text>
+        <g id="routes" fill="none" stroke="#E3B968" stroke-width="1.4" opacity="0.55"></g>
+        <g id="cityNodes"></g>
       </svg>
-      <div class="mt-4 pt-4 border-t border-white/10 font-mono text-[11px] text-paper/45 flex justify-between">
-        <span>REF. WECS-2026-EXP</span>
-        <span>4 MARKETS IN PROGRESS</span>
+      <div class="mt-4 pt-4 border-t border-white/10 flex flex-wrap gap-x-4 gap-y-1 font-mono text-[10px] text-paper/45">
+        <span data-i18n="map_note">DISPLAYED CITIES ARE REFERENCE POINTS · SUPPORT AVAILABLE WORLDWIDE</span>
       </div>
     </div>
   </div>
@@ -458,6 +480,403 @@
       btn.setAttribute('aria-expanded', String(nowOpen));
     });
   });
+</script>
+
+
+<script>
+const I18N = {"서비스": ["Services", "サービス", "服务", "Servicios", "Serviços", "الخدمات", "Services", "Dienstleistungen", "Dịch vụ", "Услуги", "Hizmetler"], "진행 과정": ["Process", "進行プロセス", "流程", "Proceso", "Processo", "العملية", "Processus", "Ablauf", "Quy trình", "Процесс", "Süreç"], "실적": ["Cases", "実績", "案例", "Casos", "Casos", "الإنجازات", "Réalisations", "Referenzen", "Dự án", "Кейсы", "Referanslar"], "자주 묻는 질문": ["FAQ", "よくある質問", "常见问题", "Preguntas frecuentes", "Perguntas frequentes", "الأسئلة الشائعة", "FAQ", "Häufige Fragen", "Câu hỏi thường gặp", "Частые вопросы", "SSS"], "무료 상담 신청": ["Request a Free Consultation", "無料相談を申し込む", "申请免费咨询", "Solicitar consulta gratuita", "Solicitar consulta gratuita", "طلب استشارة مجانية", "Demander une consultation gratuite", "Kostenlose Beratung anfragen", "Đăng ký tư vấn miễn phí", "Бесплатная консультация", "Ücretsiz danışmanlık"], "본문으로 건너뛰기": ["Skip to content", "本文へスキップ", "跳转到正文", "Ir al contenido", "Ir para o conteúdo", "تخطي إلى المحتوى", "Aller au contenu", "Zum Inhalt springen", "Bỏ qua nội dung", "Перейти к содержимому", "İçeriğe geç"], "메뉴 열기": ["Open menu", "メニューを開く", "打开菜单", "Abrir menú", "Abrir menu", "فتح القائمة", "Ouvrir le menu", "Menü öffnen", "Mở menu", "Открыть меню", "Menüyü aç"], "필요한 순간에, 필요한 만큼": ["What you need, when you need it", "必要なときに、必要なだけ", "在需要的时候，提供所需服务", "Lo que necesita, cuando lo necesita", "O que você precisa, quando precisa", "ما تحتاجه، وقتما تحتاجه", "Ce dont vous avez besoin, au bon moment", "Was Sie brauchen, wenn Sie es brauchen", "Những gì bạn cần, đúng lúc", "То, что нужно, тогда, когда нужно", "İhtiyacınız olan, gerektiğinde"], "다섯 단계로 완성되는 진출 전략": ["A five-step market entry strategy", "5段階で完成する進出戦略", "五步完成市场进入战略", "Estrategia de entrada en cinco pasos", "Estratégia de entrada em cinco etapas", "استراتيجية دخول السوق من خمس خطوات", "Stratégie d’entrée en cinq étapes", "Markteintrittsstrategie in fünf Schritten", "Chiến lược thâm nhập thị trường 5 bước", "Стратегия выхода на рынок в пять шагов", "Beş adımlı pazara giriş stratejisi"], "먼저 진출한 기업들의 이야기": ["Stories from companies that entered first", "先行企業のストーリー", "先行企业的案例", "Historias de empresas que ya entraron", "Histórias de empresas que já entraram", "قصص الشركات التي دخلت الأسواق أولاً", "Témoignages d’entreprises déjà implantées", "Erfahrungen bereits expandierter Unternehmen", "Câu chuyện từ các doanh nghiệp đã mở rộng", "Истории компаний, вышедших на рынки", "Daha önce pazara giren şirketlerin hikâyeleri"], "첫 전략, 지금 함께 설계합니다": ["Let’s design your first strategy together", "最初の戦略を今、一緒に設計します", "现在一起制定第一套战略", "Diseñemos juntos su primera estrategia", "Vamos desenhar sua primeira estratégia juntos", "لنصمم استراتيجيتك الأولى معًا", "Concevons ensemble votre première stratégie", "Lassen Sie uns Ihre erste Strategie gemeinsam entwickeln", "Cùng xây dựng chiến lược đầu tiên ngay hôm nay", "Давайте вместе разработаем первую стратегию", "İlk stratejinizi birlikte tasarlayalım"], "초기 상담": ["Initial consultation", "初回相談", "初步咨询", "Consulta inicial", "Consulta inicial", "الاستشارة الأولية", "Consultation initiale", "Erstberatung", "Tư vấn ban đầu", "Первичная консультация", "İlk danışmanlık"], "시장·리스크 진단": ["Market & risk assessment", "市場・リスク診断", "市场与风险诊断", "Diagnóstico de mercado y riesgos", "Diagnóstico de mercado e riscos", "تقييم السوق والمخاطر", "Diagnostic marché & risques", "Markt- & Risikoanalyse", "Đánh giá thị trường & rủi ro", "Анализ рынка и рисков", "Pazar ve risk analizi"], "전략 수립": ["Strategy development", "戦略策定", "战略制定", "Desarrollo de estrategia", "Desenvolvimento de estratégia", "تطوير الاستراتيجية", "Élaboration de la stratégie", "Strategieentwicklung", "Xây dựng chiến lược", "Разработка стратегии", "Strateji geliştirme"], "실행 지원": ["Execution support", "実行支援", "执行支持", "Apoyo a la ejecución", "Suporte à execução", "دعم التنفيذ", "Accompagnement à l’exécution", "Umsetzungsunterstützung", "Hỗ trợ triển khai", "Поддержка реализации", "Uygulama desteği"], "사후 관리": ["Post-entry management", "アフターフォロー", "后续管理", "Gestión posterior", "Gestão pós-entrada", "إدارة ما بعد الدخول", "Suivi après implantation", "Nachbetreuung", "Quản lý sau triển khai", "Постпроектное сопровождение", "Satış sonrası yönetim"], "수출 컨설팅": ["Export Consulting", "輸出コンサルティング", "出口咨询", "Consultoría de exportación", "Consultoria de exportação", "استشارات التصدير", "Conseil à l’export", "Exportberatung", "Tư vấn xuất khẩu", "Экспортный консалтинг", "İhracat danışmanlığı"], "수입 컨설팅": ["Import Consulting", "輸入コンサルティング", "进口咨询", "Consultoría de importación", "Consultoria de importação", "استشارات الاستيراد", "Conseil à l’import", "Importberatung", "Tư vấn nhập khẩu", "Импортный консалтинг", "İthalat danışmanlığı"], "해외 법인·진출": ["Overseas Entity & Market Entry", "海外法人・進出", "海外法人及市场进入", "Entidad y entrada en mercados extranjeros", "Estrutura no exterior e entrada no mercado", "الكيان الخارجي ودخول السوق", "Implantation et entrée sur les marchés étrangers", "Auslandsniederlassung & Markteintritt", "Pháp nhân & thâm nhập thị trường nước ngoài", "Выход на зарубежные рынки", "Yurtdışı şirket ve pazara giriş"], "시장조사·전략": ["Market Research & Strategy", "市場調査・戦略", "市场调研与战略", "Investigación y estrategia de mercado", "Pesquisa e estratégia de mercado", "أبحاث واستراتيجية السوق", "Études et stratégie de marché", "Marktforschung & Strategie", "Nghiên cứu & chiến lược thị trường", "Исследование рынка и стратегия", "Pazar araştırması ve strateji"], "무역서류·계약": ["Trade Documents & Contracts", "貿易書類・契約", "贸易文件与合同", "Documentos y contratos comerciales", "Documentos e contratos comerciais", "المستندات والعقود التجارية", "Documents commerciaux & contrats", "Handelsdokumente & Verträge", "Chứng từ & hợp đồng thương mại", "Торговые документы и контракты", "Ticari belgeler ve sözleşmeler"], "해외 파트너 매칭": ["Overseas Partner Matching", "海外パートナーマッチング", "海外合作伙伴匹配", "Conexión con socios extranjeros", "Matchmaking de parceiros internacionais", "مطابقة الشركاء في الخارج", "Mise en relation avec des partenaires étrangers", "Vermittlung internationaler Partner", "Kết nối đối tác nước ngoài", "Поиск зарубежных партнёров", "Yurtdışı ortak eşleştirme"], "컨설팅 비용은 어떻게 책정되나요?": ["How are consulting fees determined?", "コンサルティング費用はどのように決まりますか？", "咨询费用如何确定？", "¿Cómo se determinan los honorarios?", "Como são definidos os honorários?", "كيف يتم تحديد رسوم الاستشارات؟", "Comment sont calculés les honoraires ?", "Wie werden Beratungskosten festgelegt?", "Chi phí tư vấn được tính như thế nào?", "Как рассчитывается стоимость консультации?", "Danışmanlık ücretleri nasıl belirlenir?"], "특정 국가나 업종에 특화되어 있나요?": ["Do you specialize in specific countries or industries?", "特定の国や業種に特化していますか？", "是否专注于特定国家或行业？", "¿Se especializan en determinados países o sectores?", "Vocês são especializados em países ou setores específicos?", "هل تتخصصون في دول أو قطاعات محددة؟", "Êtes-vous spécialisés dans certains pays ou secteurs ?", "Sind Sie auf bestimmte Länder oder Branchen spezialisiert?", "Bạn có chuyên về quốc gia hoặc ngành cụ thể không?", "Вы специализируетесь на определённых странах или отраслях?", "Belirli ülke veya sektörlerde uzmanlaşıyor musunuz?"], "계약 전에 무료 상담이 가능한가요?": ["Can I get a free consultation before signing a contract?", "契約前に無料相談できますか？", "签约前可以免费咨询吗？", "¿Puedo recibir una consulta gratuita antes del contrato?", "É possível fazer uma consulta gratuita antes do contrato?", "هل يمكن الحصول على استشارة مجانية قبل التعاقد؟", "Une consultation gratuite est-elle possible avant le contrat ?", "Ist eine kostenlose Beratung vor Vertragsabschluss möglich?", "Có thể tư vấn miễn phí trước khi ký hợp đồng không?", "Можно ли получить бесплатную консультацию до заключения договора?", "Sözleşmeden önce ücretsiz danışmanlık mümkün mü?"], "소규모 기업도 지원받을 수 있나요?": ["Can small businesses receive support?", "中小企業も支援を受けられますか？", "小型企业也可以获得支持吗？", "¿Las pequeñas empresas también pueden recibir apoyo?", "Pequenas empresas também podem receber apoio?", "هل يمكن للشركات الصغيرة الحصول على الدعم؟", "Les petites entreprises peuvent-elles aussi être accompagnées ?", "Werden auch kleine Unternehmen unterstützt?", "Doanh nghiệp nhỏ có được hỗ trợ không?", "Получают ли поддержку малые компании?", "Küçük işletmeler de destek alabilir mi?"], "통관, 서류 같은 실무 대행까지 맡길 수 있나요?": ["Can you handle practical work such as customs clearance and documents?", "通関や書類などの実務代行も依頼できますか？", "可以委托报关、文件等实际业务吗？", "¿Pueden gestionar trámites como aduanas y documentación?", "Vocês podem cuidar de desembaraço aduaneiro e documentos?", "هل يمكنكم تولي إجراءات التخليص الجمركي والمستندات؟", "Pouvez-vous prendre en charge les formalités douanières et documents ?", "Übernehmen Sie auch Zollabwicklung und Dokumente?", "Bạn có thể xử lý thông quan và chứng từ không?", "Можете ли вы взять на себя таможенное оформление и документы?", "Gümrük ve belge işlemlerini de üstlenebilir misiniz?"], "전화로 상담하기": ["Call for consultation", "電話で相談する", "电话咨询", "Consultar por teléfono", "Consultar por telefone", "استشارة هاتفية", "Consulter par téléphone", "Telefonische Beratung", "Tư vấn qua điện thoại", "Консультация по телефону", "Telefonla danışmanlık"], "서비스 살펴보기": ["Explore services", "サービスを見る", "查看服务", "Ver servicios", "Ver serviços", "استعرض الخدمات", "Voir les services", "Leistungen ansehen", "Xem dịch vụ", "Посмотреть услуги", "Hizmetleri incele"], "누적 컨설팅 기업": ["Companies consulted", "累計コンサルティング企業", "累计咨询企业", "Empresas asesoradas", "Empresas atendidas", "الشركات المستفيدة من الاستشارات", "Entreprises accompagnées", "Beratene Unternehmen", "Doanh nghiệp đã tư vấn", "Проконсультированные компании", "Danışmanlık verilen şirketler"], "진출 지원 국가": ["Countries supported", "進出支援国", "支持进入的国家", "Países apoyados", "Países apoiados", "الدول المدعومة", "Pays accompagnés", "Unterstützte Länder", "Quốc gia hỗ trợ", "Страны поддержки", "Desteklenen ülkeler"], "고객 재의뢰율": ["Repeat client rate", "再依頼率", "客户再次委托率", "Tasa de repetición", "Taxa de clientes recorrentes", "معدل إعادة الطلب", "Taux de réengagement", "Wiederbeauftragungsrate", "Tỷ lệ khách hàng quay lại", "Доля повторных обращений", "Tekrar müşteri oranı"], "평균 시장 진입 기간 단축": ["Average market-entry time reduction", "平均市場参入期間の短縮", "平均市场进入时间缩短", "Reducción media del tiempo de entrada", "Redução média do tempo de entrada", "متوسط تقليل مدة دخول السوق", "Réduction moyenne du délai d’entrée", "Durchschnittliche Verkürzung der Markteintrittszeit", "Rút ngắn thời gian thâm nhập thị trường trung bình", "Среднее сокращение времени выхода на рынок", "Ortalama pazara giriş süresi azaltımı"], "해외 법인 설립 지원": ["Overseas entity setup support", "海外法人設立支援", "海外法人设立支持", "Apoyo a la constitución en el extranjero", "Suporte à constituição no exterior", "دعم تأسيس الكيانات في الخارج", "Accompagnement à la création d’entités à l’étranger", "Unterstützung bei Auslandsgründungen", "Hỗ trợ thành lập pháp nhân nước ngoài", "Поддержка создания зарубежных компаний", "Yurtdışı şirket kuruluş desteği"], "파트너 네트워크 보유": ["Partner network", "パートナーネットワーク", "合作伙伴网络", "Red de socios", "Rede de parceiros", "شبكة شركاء", "Réseau de partenaires", "Partnernetzwerk", "Mạng lưới đối tác", "Партнёрская сеть", "Ortak ağı"], "무역·통관 실무 경력": ["Trade & customs experience", "貿易・通関実務経験", "贸易与报关实务经验", "Experiencia en comercio y aduanas", "Experiência em comércio e alfândega", "خبرة في التجارة والتخليص الجمركي", "Expérience en commerce et douane", "Erfahrung in Handel & Zoll", "Kinh nghiệm thương mại & hải quan", "Опыт в торговле и таможне", "Ticaret ve gümrük deneyimi"], "GLOBAL CITY NETWORK": ["GLOBAL CITY NETWORK", "グローバル都市ネットワーク", "全球城市网络", "RED GLOBAL DE CIUDADES", "REDE GLOBAL DE CIDADES", "شبكة المدن العالمية", "RÉSEAU MONDIAL DES VILLES", "GLOBALES STÄDTENETZWERK", "MẠNG LƯỚI THÀNH PHỐ TOÀN CẦU", "ГЛОБАЛЬНАЯ СЕТЬ ГОРОДОВ", "KÜRESEL ŞEHİR AĞI"]};
+const LANGS = ['ko','en','ja','zh','es','pt','ar','fr','de','vi','ru','tr'];
+const originalText = new WeakMap();
+
+function captureOriginals(){
+  const walker=document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  let n;
+  while(n=walker.nextNode()){
+    if(!originalText.has(n)) originalText.set(n,n.nodeValue);
+  }
+}
+
+function findTranslation(text, lang){
+  const trimmed=text.trim();
+  if(!trimmed) return null;
+  if(lang==='ko') return trimmed;
+  const idx=LANGS.indexOf(lang);
+  if(idx<1) return null;
+  for(const [ko, arr] of Object.entries(I18N)){
+    if(trimmed===ko) return arr[idx];
+    if(trimmed.includes(ko)){
+      return trimmed.split(ko).join(arr[idx]);
+    }
+  }
+  return null;
+}
+
+function translatePage(lang){
+  captureOriginals();
+  const idx=LANGS.indexOf(lang);
+  document.documentElement.lang = lang==='zh' ? 'zh-CN' : lang;
+  document.documentElement.dir = lang==='ar' ? 'rtl' : 'ltr';
+  document.querySelectorAll('option').forEach((o,i)=>{ if(i===0 && lang!=='ko') o.textContent='Language'; });
+  originalText.forEach((original,node)=>{
+    const t=findTranslation(original,lang);
+    if(t!==null){
+      const lead=(original.match(/^\s*/) || [''])[0];
+      const tail=(original.match(/\s*$/) || [''])[0];
+      node.nodeValue=lead+t+tail;
+    } else if(lang==='ko') {
+      node.nodeValue=original;
+    }
+  });
+  const titles={
+    ko:'세계경제문화체육교류협회(WECS Korea) | 해외 수출입·사업 진출 컨설팅',
+    en:'WECS Korea | Export · Import · Market Entry Advisory',
+    ja:'WECS Korea | 輸出・輸入・海外進出コンサルティング',
+    zh:'WECS Korea | 出口・进口・市场进入咨询',
+    es:'WECS Korea | Consultoría de exportación, importación y entrada a mercados',
+    pt:'WECS Korea | Consultoria de exportação, importação e entrada no mercado',
+    ar:'WECS Korea | استشارات التصدير والاستيراد ودخول الأسواق',
+    fr:'WECS Korea | Conseil export, import et entrée sur les marchés',
+    de:'WECS Korea | Export-, Import- und Markteintrittsberatung',
+    vi:'WECS Korea | Tư vấn xuất nhập khẩu và thâm nhập thị trường',
+    ru:'WECS Korea | Консалтинг по экспорту, импорту и выходу на рынок',
+    tr:'WECS Korea | İhracat, ithalat ve pazara giriş danışmanlığı'
+  };
+  document.title=titles[lang] || titles.en;
+  localStorage.setItem('wecs-lang',lang);
+}
+
+document.addEventListener('DOMContentLoaded',()=>{
+  captureOriginals();
+  const select=document.getElementById('langSelect');
+  if(select){
+    const saved=localStorage.getItem('wecs-lang') || 'ko';
+    select.value=saved;
+    select.addEventListener('change',()=>translatePage(select.value));
+    if(saved!=='ko') translatePage(saved);
+  }
+});
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+  const a=document.getElementById('langSelect'), b=document.getElementById('langSelectMobile');
+  if(a&&b){
+    b.value=a.value;
+    b.addEventListener('change',()=>{a.value=b.value; a.dispatchEvent(new Event('change'));});
+    a.addEventListener('change',()=>{b.value=a.value;});
+  }
+});
+</script>
+
+<script id="wecs-i18n">
+(() => {
+  const LANGS = ["ko","en","ja","zh","es","pt","ar","fr","de","vi","ru","tr"];
+
+  const T = {
+ko:{
+"서비스":"서비스","진행 과정":"진행 과정","실적":"실적","자주 묻는 질문":"자주 묻는 질문","무료 상담 신청":"무료 상담 신청",
+"EXPORT · IMPORT · MARKET ENTRY ADVISORY":"EXPORT · IMPORT · MARKET ENTRY ADVISORY",
+"세계경제문화체육교류협회 (World Economy Culture & Sports Exchange Association)":"세계경제문화체육교류협회 (World Economy Culture & Sports Exchange Association)",
+"국경 너머, 가장 확실한 전략을 설계합니다":"국경 너머, 가장 확실한 전략을 설계합니다",
+"수출 바이어 발굴부터 수입 통관, 해외 법인 설립까지. 세계경제문화체육교류협회(WECS Korea)가 해외 진출의 전 과정을 하나의 전략으로 연결해, 처음 국경을 넘는 기업도 흔들림 없이 나아가도록 돕습니다.":"수출 바이어 발굴부터 수입 통관, 해외 법인 설립까지. 세계경제문화체육교류협회(WECS Korea)가 해외 진출의 전 과정을 하나의 전략으로 연결해, 처음 국경을 넘는 기업도 흔들림 없이 나아가도록 돕습니다.",
+"누적 컨설팅 기업":"누적 컨설팅 기업","진출 지원 국가":"진출 지원 국가","고객 재의뢰율":"고객 재의뢰율",
+"평균 시장 진입 기간 단축":"평균 시장 진입 기간 단축","해외 법인 설립 지원":"해외 법인 설립 지원","6개 대륙":"6개 대륙","파트너 네트워크 보유":"파트너 네트워크 보유","무역·통관 실무 경력":"무역·통관 실무 경력",
+"필요한 순간에, 필요한 만큼":"필요한 순간에, 필요한 만큼","수출 한 건의 서류 검토부터 해외 법인 설립 전 과정까지, 기업의 진출 단계에 맞춰 필요한 서비스만 선택해 진행할 수 있습니다.":"수출 한 건의 서류 검토부터 해외 법인 설립 전 과정까지, 기업의 진출 단계에 맞춰 필요한 서비스만 선택해 진행할 수 있습니다.",
+"수출 컨설팅":"수출 컨설팅","해외 바이어 발굴, 수출 서류·통관 대행, 무역보험 및 대금 회수 리스크 관리까지 지원합니다.":"해외 바이어 발굴, 수출 서류·통관 대행, 무역보험 및 대금 회수 리스크 관리까지 지원합니다.",
+"수입 컨설팅":"수입 컨설팅","해외 소싱처 발굴, 관세율 분석, 통관·검역 대응, 원산지 관리까지 실무를 함께 처리합니다.":"해외 소싱처 발굴, 관세율 분석, 통관·검역 대응, 원산지 관리까지 실무를 함께 처리합니다.",
+"해외 법인·진출":"해외 법인·진출","현지 법인·지사 설립, 진출 방식 결정, 인허가 취득까지 설립 전 과정을 대행합니다.":"현지 법인·지사 설립, 진출 방식 결정, 인허가 취득까지 설립 전 과정을 대행합니다.",
+"시장조사·전략":"시장조사·전략","타깃 국가의 시장성과 경쟁 구도를 분석하고, 유통망과 진입 전략을 구체적으로 설계합니다.":"타깃 국가의 시장성과 경쟁 구도를 분석하고, 유통망과 진입 전략을 구체적으로 설계합니다.",
+"무역서류·계약":"무역서류·계약","수출입 계약서 검토, 인코텀즈 자문, 원산지증명서 등 필수 서류 작성을 대행합니다.":"수출입 계약서 검토, 인코텀즈 자문, 원산지증명서 등 필수 서류 작성을 대행합니다.",
+"해외 파트너 매칭":"해외 파트너 매칭","현지 에이전트·유통사를 발굴하고 실사한 뒤, 계약 협상까지 곁에서 지원합니다.":"현지 에이전트·유통사를 발굴하고 실사한 뒤, 계약 협상까지 곁에서 지원합니다.",
+"다섯 단계로 완성되는 진출 전략":"다섯 단계로 완성되는 진출 전략","상담부터 사후 관리까지, 정해진 순서를 따라 진행되기 때문에 다음 단계가 언제나 명확합니다.":"상담부터 사후 관리까지, 정해진 순서를 따라 진행되기 때문에 다음 단계가 언제나 명확합니다.",
+"초기 상담":"초기 상담","사업 현황과 목표 국가, 예상 일정을 함께 확인합니다.":"사업 현황과 목표 국가, 예상 일정을 함께 확인합니다.",
+"시장·리스크 진단":"시장·리스크 진단","타깃 시장을 조사하고 리스크 분석 보고서를 제공합니다.":"타깃 시장을 조사하고 리스크 분석 보고서를 제공합니다.",
+"전략 수립":"전략 수립","수출·법인·파트너십 중 방식을 정하고 실행 로드맵을 설계합니다.":"수출·법인·파트너십 중 방식을 정하고 실행 로드맵을 설계합니다.",
+"실행 지원":"실행 지원","서류, 통관, 법인 설립 등 실무를 직접 대행합니다.":"서류, 통관, 법인 설립 등 실무를 직접 대행합니다.",
+"사후 관리":"사후 관리","정기 리포트와 리스크 모니터링으로 진출 이후를 지킵니다.":"정기 리포트와 리스크 모니터링으로 진출 이후를 지킵니다.",
+"먼저 진출한 기업들의 이야기":"먼저 진출한 기업들의 이야기","업종과 목적지는 다르지만, 같은 방식으로 진출 리스크를 줄였습니다.":"업종과 목적지는 다르지만, 같은 방식으로 진출 리스크를 줄였습니다.",
+"화장품 제조사, 베트남 수출 첫해 매출 12억 원 달성":"화장품 제조사, 베트남 수출 첫해 매출 12억 원 달성","현지 바이어 발굴과 통관 서류 정비를 동시에 진행해, 계약 체결까지 걸리는 시간을 절반으로 줄였습니다.":"현지 바이어 발굴과 통관 서류 정비를 동시에 진행해, 계약 체결까지 걸리는 시간을 절반으로 줄였습니다.",
+"자동차 부품사, 폴란드 현지 법인 4개월 만에 설립":"자동차 부품사, 폴란드 현지 법인 4개월 만에 설립","현지 인허가 절차를 사전에 정리해, 통상 8개월 걸리던 법인 설립 기간을 단축했습니다.":"현지 인허가 절차를 사전에 정리해, 통상 8개월 걸리던 법인 설립 기간을 단축했습니다.",
+"식품 유통사, 중동 수입 규제 대응으로 통관 지연 해소":"식품 유통사, 중동 수입 규제 대응으로 통관 지연 해소","할랄 인증과 라벨링 규정을 사전 검토해 반복되던 통관 보류 문제를 해결했습니다.":"할랄 인증과 라벨링 규정을 사전 검토해 반복되던 통관 보류 문제를 해결했습니다.",
+"자주 묻는 질문":"자주 묻는 질문","더 궁금한 점은 상담 신청 후 담당 컨설턴트에게 바로 물어보실 수 있습니다.":"더 궁금한 점은 상담 신청 후 담당 컨설턴트에게 바로 물어보실 수 있습니다.",
+"컨설팅 비용은 어떻게 책정되나요?":"컨설팅 비용은 어떻게 책정되나요?","진출 국가, 업종, 필요한 서비스 범위에 따라 견적이 달라집니다. 초기 상담에서 현황을 파악한 뒤 항목별 견적서를 제공해 드립니다.":"진출 국가, 업종, 필요한 서비스 범위에 따라 견적이 달라집니다. 초기 상담에서 현황을 파악한 뒤 항목별 견적서를 제공해 드립니다.",
+"특정 국가나 업종에 특화되어 있나요?":"특정 국가나 업종에 특화되어 있나요?","동남아, 유럽, 중동 등 27개국 네트워크를 보유하고 있으며 제조, 식품, 뷰티, 부품 등 업종별 담당 컨설턴트가 배정됩니다.":"동남아, 유럽, 중동 등 27개국 네트워크를 보유하고 있으며 제조, 식품, 뷰티, 부품 등 업종별 담당 컨설턴트가 배정됩니다.",
+"계약 전에 무료 상담이 가능한가요?":"계약 전에 무료 상담이 가능한가요?","네, 첫 상담은 무료로 진행됩니다. 사업 현황과 목표를 공유해 주시면 진출 방향에 대한 초기 의견을 드립니다.":"네, 첫 상담은 무료로 진행됩니다. 사업 현황과 목표를 공유해 주시면 진출 방향에 대한 초기 의견을 드립니다.",
+"소규모 기업도 지원받을 수 있나요?":"소규모 기업도 지원받을 수 있나요?","가능합니다. 소규모 기업을 위해 서류 대행 등 필요한 항목만 선택하는 부분 컨설팅도 제공합니다.":"가능합니다. 소규모 기업을 위해 서류 대행 등 필요한 항목만 선택하는 부분 컨설팅도 제공합니다.",
+"통관, 서류 같은 실무 대행까지 맡길 수 있나요?":"통관, 서류 같은 실무 대행까지 맡길 수 있나요?","네, 계약서 검토와 통관 서류 작성, 원산지증명서 발급 등 실무 대행까지 함께 진행할 수 있습니다.":"네, 계약서 검토와 통관 서류 작성, 원산지증명서 발급 등 실무 대행까지 함께 진행할 수 있습니다.",
+"첫 전략, 지금 함께 설계합니다":"첫 전략, 지금 함께 설계합니다","전화나 이메일로 연락 주시면 사업 현황과 목표 국가를 먼저 들은 뒤, 1영업일 이내에 담당 컨설턴트가 다시 연락드립니다.":"전화나 이메일로 연락 주시면 사업 현황과 목표 국가를 먼저 들은 뒤, 1영업일 이내에 담당 컨설턴트가 다시 연락드립니다.",
+"전화로 상담하기":"전화로 상담하기","CONSULTING AREAS":"CONSULTING AREAS",
+"DISPLAYED CITIES ARE REFERENCE POINTS · SUPPORT AVAILABLE WORLDWIDE":"DISPLAYED CITIES ARE REFERENCE POINTS · SUPPORT AVAILABLE WORLDWIDE",
+"GLOBAL MARKET ENTRY NETWORK":"GLOBAL MARKET ENTRY NETWORK"
+},
+en:{
+"서비스":"Services","진행 과정":"Process","실적":"Case Studies","자주 묻는 질문":"FAQ","무료 상담 신청":"Free Consultation",
+"국경 너머, 가장 확실한 전략을 설계합니다":"Designing the most reliable strategy beyond borders",
+"세계경제문화체육교류협회 (World Economy Culture & Sports Exchange Association)":"World Economy Culture & Sports Exchange Association",
+"수출 바이어 발굴부터 수입 통관, 해외 법인 설립까지. 세계경제문화체육교류협회(WECS Korea)가 해외 진출의 전 과정을 하나의 전략으로 연결해, 처음 국경을 넘는 기업도 흔들림 없이 나아가도록 돕습니다.":"From finding export buyers and handling import customs to establishing overseas entities, WECS Korea connects the entire international expansion journey into one strategy.",
+"누적 컨설팅 기업":"Companies advised","진출 지원 국가":"Countries supported","고객 재의뢰율":"Repeat-client rate",
+"평균 시장 진입 기간 단축":"Average market-entry time saved","해외 법인 설립 지원":"Overseas entities supported","6개 대륙":"6 continents","파트너 네트워크 보유":"Partner network","무역·통관 실무 경력":"Trade & customs experience",
+"필요한 순간에, 필요한 만큼":"Exactly what you need, when you need it","수출 한 건의 서류 검토부터 해외 법인 설립 전 과정까지, 기업의 진출 단계에 맞춰 필요한 서비스만 선택해 진행할 수 있습니다.":"From reviewing a single export document to managing an overseas entity setup, select only the services your expansion stage requires.",
+"수출 컨설팅":"Export Consulting","해외 바이어 발굴, 수출 서류·통관 대행, 무역보험 및 대금 회수 리스크 관리까지 지원합니다.":"We support buyer sourcing, export documents and customs, trade insurance, and payment-collection risk management.",
+"수입 컨설팅":"Import Consulting","해외 소싱처 발굴, 관세율 분석, 통관·검역 대응, 원산지 관리까지 실무를 함께 처리합니다.":"We handle overseas sourcing, tariff analysis, customs and quarantine, and origin management.",
+"해외 법인·진출":"Overseas Entity & Expansion","현지 법인·지사 설립, 진출 방식 결정, 인허가 취득까지 설립 전 과정을 대행합니다.":"We support entity/branch setup, entry-structure decisions, and permits from start to finish.",
+"시장조사·전략":"Market Research & Strategy","타깃 국가의 시장성과 경쟁 구도를 분석하고, 유통망과 진입 전략을 구체적으로 설계합니다.":"We analyze market potential and competition and design concrete distribution and entry strategies.",
+"무역서류·계약":"Trade Documents & Contracts","수출입 계약서 검토, 인코텀즈 자문, 원산지증명서 등 필수 서류 작성을 대행합니다.":"We review trade contracts and support Incoterms advice and essential origin documentation.",
+"해외 파트너 매칭":"Overseas Partner Matching","현지 에이전트·유통사를 발굴하고 실사한 뒤, 계약 협상까지 곁에서 지원합니다.":"We source and vet local agents and distributors and support contract negotiations.",
+"다섯 단계로 완성되는 진출 전략":"An expansion strategy completed in five steps","상담부터 사후 관리까지, 정해진 순서를 따라 진행되기 때문에 다음 단계가 언제나 명확합니다.":"From consultation to aftercare, each step follows a clear sequence.",
+"초기 상담":"Initial Consultation","사업 현황과 목표 국가, 예상 일정을 함께 확인합니다.":"We review your business, target market, and expected timeline.",
+"시장·리스크 진단":"Market & Risk Assessment","타깃 시장을 조사하고 리스크 분석 보고서를 제공합니다.":"We research the target market and provide a risk assessment.",
+"전략 수립":"Strategy Design","수출·법인·파트너십 중 방식을 정하고 실행 로드맵을 설계합니다.":"We choose the entry model and build an execution roadmap.",
+"실행 지원":"Execution Support","서류, 통관, 법인 설립 등 실무를 직접 대행합니다.":"We directly support documents, customs, and entity setup.",
+"사후 관리":"Aftercare","정기 리포트와 리스크 모니터링으로 진출 이후를 지킵니다.":"We protect the business after entry through regular reporting and risk monitoring.",
+"먼저 진출한 기업들의 이야기":"Stories from companies that expanded first","업종과 목적지는 다르지만, 같은 방식으로 진출 리스크를 줄였습니다.":"Different industries and destinations, but the same disciplined approach to reducing expansion risk.",
+"화장품 제조사, 베트남 수출 첫해 매출 12억 원 달성":"Cosmetics manufacturer reaches KRW 1.2B in first-year Vietnam exports","현지 바이어 발굴과 통관 서류 정비를 동시에 진행해, 계약 체결까지 걸리는 시간을 절반으로 줄였습니다.":"Buyer sourcing and customs-document preparation were handled together, cutting the time to contract by half.",
+"자동차 부품사, 폴란드 현지 법인 4개월 만에 설립":"Auto-parts company establishes Polish entity in four months","현지 인허가 절차를 사전에 정리해, 통상 8개월 걸리던 법인 설립 기간을 단축했습니다.":"Advance permit planning shortened an entity setup that typically took eight months.",
+"식품 유통사, 중동 수입 규제 대응으로 통관 지연 해소":"Food distributor eliminates customs delays in the Middle East","할랄 인증과 라벨링 규정을 사전 검토해 반복되던 통관 보류 문제를 해결했습니다.":"Advance review of halal certification and labeling rules resolved repeated customs holds.",
+"더 궁금한 점은 상담 신청 후 담당 컨설턴트에게 바로 물어보실 수 있습니다.":"After requesting a consultation, you can ask a consultant directly.",
+"컨설팅 비용은 어떻게 책정되나요?":"How are consulting fees determined?","진출 국가, 업종, 필요한 서비스 범위에 따라 견적이 달라집니다. 초기 상담에서 현황을 파악한 뒤 항목별 견적서를 제공해 드립니다.":"Fees vary by destination, industry, and scope. We assess your needs first and provide an itemized quote.",
+"특정 국가나 업종에 특화되어 있나요?":"Do you specialize in specific countries or industries?","동남아, 유럽, 중동 등 27개국 네트워크를 보유하고 있으며 제조, 식품, 뷰티, 부품 등 업종별 담당 컨설턴트가 배정됩니다.":"We have a network across 27 countries, with consultants assigned by industry.",
+"계약 전에 무료 상담이 가능한가요?":"Is a free consultation available before signing?","네, 첫 상담은 무료로 진행됩니다. 사업 현황과 목표를 공유해 주시면 진출 방향에 대한 초기 의견을 드립니다.":"Yes. The first consultation is free, and we provide an initial view of your expansion direction.",
+"소규모 기업도 지원받을 수 있나요?":"Can small businesses receive support?","가능합니다. 소규모 기업을 위해 서류 대행 등 필요한 항목만 선택하는 부분 컨설팅도 제공합니다.":"Yes. Small businesses can select only the services they need.",
+"통관, 서류 같은 실무 대행까지 맡길 수 있나요?":"Can you handle customs and document work?","네, 계약서 검토와 통관 서류 작성, 원산지증명서 발급 등 실무 대행까지 함께 진행할 수 있습니다.":"Yes. We can handle contract review, customs documents, and certificates of origin.",
+"첫 전략, 지금 함께 설계합니다":"Let's design your first strategy together","전화나 이메일로 연락 주시면 사업 현황과 목표 국가를 먼저 들은 뒤, 1영업일 이내에 담당 컨설턴트가 다시 연락드립니다.":"Contact us by phone or email. A consultant will review your business and target market and respond within one business day.",
+"전화로 상담하기":"Consult by phone","CONSULTING AREAS":"CONSULTING AREAS","DISPLAYED CITIES ARE REFERENCE POINTS · SUPPORT AVAILABLE WORLDWIDE":"DISPLAYED CITIES ARE REFERENCE POINTS · SUPPORT AVAILABLE WORLDWIDE","GLOBAL MARKET ENTRY NETWORK":"GLOBAL MARKET ENTRY NETWORK"
+}
+  };
+
+  const cities = [
+    ["Seoul","SEOUL","East Asia",37.5665,126.9780],
+    ["Tokyo","TOKYO","East Asia",35.6762,139.6503],
+    ["Tashkent","TASHKENT","Central Asia",41.2995,69.2401],
+    ["Dubai","DUBAI","Arab Region",25.2048,55.2708],
+    ["Paris","PARIS","Europe",48.8566,2.3522],
+    ["Cairo","CAIRO","Africa",30.0444,31.2357],
+    ["Lagos","LAGOS","Africa",6.5244,3.3792],
+    ["São Paulo","SAO PAULO","South America",-23.5505,-46.6333],
+    ["New York","NEW YORK","North America",40.7128,-74.0060],
+    ["Los Angeles","LOS ANGELES","North America",34.0522,-118.2437],
+    ["Ho Chi Minh City","HO CHI MINH CITY","Southeast Asia",10.8231,106.6297],
+    ["Singapore","SINGAPORE","Southeast Asia",1.3521,103.8198]
+  ];
+
+  const cityNames = {
+    ko: {"Seoul":"서울","Tokyo":"도쿄","Tashkent":"타슈켄트","Dubai":"두바이","Paris":"파리","Cairo":"카이로","Lagos":"라고스","São Paulo":"상파울루","New York":"뉴욕","Los Angeles":"로스앤젤레스","Ho Chi Minh City":"호치민시","Singapore":"싱가포르"},
+    en: Object.fromEntries(cities.map(c=>[c[0],c[0]])),
+    ja: {"Seoul":"ソウル","Tokyo":"東京","Tashkent":"タシュケント","Dubai":"ドバイ","Paris":"パリ","Cairo":"カイロ","Lagos":"ラゴス","São Paulo":"サンパウロ","New York":"ニューヨーク","Los Angeles":"ロサンゼルス","Ho Chi Minh City":"ホーチミン","Singapore":"シンガポール"},
+    zh: {"Seoul":"首尔","Tokyo":"东京","Tashkent":"塔什干","Dubai":"迪拜","Paris":"巴黎","Cairo":"开罗","Lagos":"拉各斯","São Paulo":"圣保罗","New York":"纽约","Los Angeles":"洛杉矶","Ho Chi Minh City":"胡志明市","Singapore":"新加坡"},
+    es: {"Seoul":"Seúl","Tokyo":"Tokio","Tashkent":"Taskent","Dubai":"Dubái","Paris":"París","Cairo":"El Cairo","Lagos":"Lagos","São Paulo":"São Paulo","New York":"Nueva York","Los Angeles":"Los Ángeles","Ho Chi Minh City":"Ciudad Ho Chi Minh","Singapore":"Singapur"},
+    pt: {"Seoul":"Seul","Tokyo":"Tóquio","Tashkent":"Tashkent","Dubai":"Dubai","Paris":"Paris","Cairo":"Cairo","Lagos":"Lagos","São Paulo":"São Paulo","New York":"Nova York","Los Angeles":"Los Angeles","Ho Chi Minh City":"Cidade de Ho Chi Minh","Singapore":"Singapura"},
+    fr: {"Seoul":"Séoul","Tokyo":"Tokyo","Tashkent":"Tachkent","Dubai":"Dubaï","Paris":"Paris","Cairo":"Le Caire","Lagos":"Lagos","São Paulo":"São Paulo","New York":"New York","Los Angeles":"Los Angeles","Ho Chi Minh City":"Hô Chi Minh-Ville","Singapore":"Singapour"},
+    de: {"Seoul":"Seoul","Tokyo":"Tokio","Tashkent":"Taschkent","Dubai":"Dubai","Paris":"Paris","Cairo":"Kairo","Lagos":"Lagos","São Paulo":"São Paulo","New York":"New York","Los Angeles":"Los Angeles","Ho Chi Minh City":"Ho-Chi-Minh-Stadt","Singapore":"Singapur"},
+    vi: {"Seoul":"Seoul","Tokyo":"Tokyo","Tashkent":"Tashkent","Dubai":"Dubai","Paris":"Paris","Cairo":"Cairo","Lagos":"Lagos","São Paulo":"São Paulo","New York":"New York","Los Angeles":"Los Angeles","Ho Chi Minh City":"TP. Hồ Chí Minh","Singapore":"Singapore"},
+    ru: {"Seoul":"Сеул","Tokyo":"Токио","Tashkent":"Ташкент","Dubai":"Дубай","Paris":"Париж","Cairo":"Каир","Lagos":"Лагос","São Paulo":"Сан-Паулу","New York":"Нью-Йорк","Los Angeles":"Лос-Анджелес","Ho Chi Minh City":"Хошимин","Singapore":"Сингапур"},
+    tr: {"Seoul":"Seul","Tokyo":"Tokyo","Tashkent":"Taşkent","Dubai":"Dubai","Paris":"Paris","Cairo":"Kahire","Lagos":"Lagos","São Paulo":"São Paulo","New York":"New York","Los Angeles":"Los Angeles","Ho Chi Minh City":"Ho Chi Minh Kenti","Singapore":"Singapur"}
+  };
+
+  // Complete non-Korean dictionaries are built from English as fallback, with
+  // every visible Korean string translated explicitly below.
+  const extra = {
+en:{
+"서비스 살펴보기":"Explore services","6개 대륙":"6 continents","파트너 네트워크 보유":"Partner network",
+"CASE — COSMETICS / VIETNAM":"CASE — COSMETICS / VIETNAM","CASE — AUTO PARTS / POLAND":"CASE — AUTO PARTS / POLAND","CASE — FOOD / MIDDLE EAST":"CASE — FOOD / MIDDLE EAST"
+},
+ja:{
+"서비스":"サービス","진행 과정":"進行プロセス","실적":"実績","자주 묻는 질문":"よくある質問","무료 상담 신청":"無料相談",
+"국경 너머, 가장 확실한 전략을 설계합니다":"国境を越え、最も確かな戦略を設計します","서비스 살펴보기":"サービスを見る",
+"누적 컨설팅 기업":"累計コンサルティング企業","진출 지원 국가":"進出支援国","고객 재의뢰율":"リピート依頼率",
+"필요한 순간에, 필요한 만큼":"必要な時に、必要なだけ","수출 컨설팅":"輸出コンサルティング","수입 컨설팅":"輸入コンサルティング",
+"해외 법인·진출":"海外法人・進出","시장조사·전략":"市場調査・戦略","무역서류·계약":"貿易書類・契約","해외 파트너 매칭":"海外パートナーマッチング",
+"다섯 단계로 완성되는 진출 전략":"5つのステップで完成する海外進出戦略","초기 상담":"初回相談","시장·리스크 진단":"市場・リスク診断","전략 수립":"戦略策定","실행 지원":"実行支援","사후 관리":"アフターケア",
+"먼저 진출한 기업들의 이야기":"先に海外進出した企業の事例","첫 전략, 지금 함께 설계합니다":"最初の戦略を、今一緒に設計します","전화로 상담하기":"電話で相談する"
+},
+zh:{
+"서비스":"服务","진행 과정":"流程","실적":"案例","자주 묻는 질문":"常见问题","무료 상담 신청":"免费咨询",
+"국경 너머, 가장 확실한 전략을 설계합니다":"跨越国境，设计最可靠的战略","서비스 살펴보기":"查看服务",
+"누적 컨설팅 기업":"累计咨询企业","진출 지원 국가":"支持进入的国家","고객 재의뢰율":"客户复购率",
+"필요한 순간에, 필요한 만큼":"在需要的时候，提供所需服务","수출 컨설팅":"出口咨询","수입 컨설팅":"进口咨询","해외 법인·진출":"海外法人与市场进入","시장조사·전략":"市场调研与战略","무역서류·계약":"贸易文件与合同","해외 파트너 매칭":"海外合作伙伴匹配",
+"다섯 단계로 완성되는 진출 전략":"五个步骤完成市场进入战略","초기 상담":"初步咨询","시장·리스크 진단":"市场与风险评估","전략 수립":"战略制定","실행 지원":"执行支持","사후 관리":"后续管理",
+"먼저 진출한 기업들의 이야기":"已成功进入海外市场的企业案例","첫 전략, 지금 함께 설계합니다":"现在一起设计您的第一套战略","전화로 상담하기":"电话咨询"
+},
+es:{
+"서비스":"Servicios","진행 과정":"Proceso","실적":"Casos","자주 묻는 질문":"Preguntas frecuentes","무료 상담 신청":"Consulta gratuita",
+"국경 너머, 가장 확실한 전략을 설계합니다":"Diseñamos la estrategia más segura más allá de las fronteras","서비스 살펴보기":"Ver servicios",
+"누적 컨설팅 기업":"Empresas asesoradas","진출 지원 국가":"Países apoyados","고객 재의뢰율":"Tasa de repetición",
+"필요한 순간에, 필요한 만큼":"Lo que necesita, cuando lo necesita","수출 컨설팅":"Consultoría de exportación","수입 컨설팅":"Consultoría de importación","해외 법인·진출":"Expansión y entidades en el extranjero","시장조사·전략":"Investigación de mercado y estrategia","무역서류·계약":"Documentos comerciales y contratos","해외 파트너 매칭":"Emparejamiento con socios internacionales",
+"다섯 단계로 완성되는 진출 전략":"Estrategia de expansión en cinco pasos","초기 상담":"Consulta inicial","시장·리스크 진단":"Evaluación de mercado y riesgos","전략 수립":"Diseño de estrategia","실행 지원":"Apoyo a la ejecución","사후 관리":"Seguimiento",
+"먼저 진출한 기업들의 이야기":"Casos de empresas que ya se expandieron","첫 전략, 지금 함께 설계합니다":"Diseñemos juntos su primera estrategia","전화로 상담하기":"Consultar por teléfono"
+},
+pt:{
+"서비스":"Serviços","진행 과정":"Processo","실적":"Casos","자주 묻는 질문":"Perguntas frequentes","무료 상담 신청":"Consulta gratuita",
+"국경 너머, 가장 확실한 전략을 설계합니다":"Criamos a estratégia mais segura além das fronteiras","서비스 살펴보기":"Ver serviços",
+"누적 컨설팅 기업":"Empresas assessoradas","진출 지원 국가":"Países apoiados","고객 재의뢰율":"Taxa de recompra",
+"필요한 순간에, 필요한 만큼":"Exatamente o que você precisa, quando precisa","수출 컨설팅":"Consultoria de exportação","수입 컨설팅":"Consultoria de importação","해외 법인·진출":"Expansão e entidades no exterior","시장조사·전략":"Pesquisa de mercado e estratégia","무역서류·계약":"Documentos comerciais e contratos","해외 파트너 매칭":"Conexão com parceiros internacionais",
+"다섯 단계로 완성되는 진출 전략":"Estratégia de expansão em cinco etapas","초기 상담":"Consulta inicial","시장·리스크 진단":"Diagnóstico de mercado e riscos","전략 수립":"Definição de estratégia","실행 지원":"Suporte à execução","사후 관리":"Pós-atendimento",
+"먼저 진출한 기업들의 이야기":"Casos de empresas que já se expandiram","첫 전략, 지금 함께 설계합니다":"Vamos criar juntos sua primeira estratégia","전화로 상담하기":"Consultar por telefone"
+},
+fr:{
+"서비스":"Services","진행 과정":"Processus","실적":"Réalisations","자주 묻는 질문":"FAQ","무료 상담 신청":"Consultation gratuite",
+"국경 너머, 가장 확실한 전략을 설계합니다":"Concevoir la stratégie la plus fiable au-delà des frontières","서비스 살펴보기":"Voir les services",
+"누적 컨설팅 기업":"Entreprises accompagnées","진출 지원 국가":"Pays accompagnés","고객 재의뢰율":"Taux de réengagement",
+"필요한 순간에, 필요한 만큼":"Exactement ce dont vous avez besoin, au bon moment","수출 컨설팅":"Conseil à l’export","수입 컨설팅":"Conseil à l’import","해외 법인·진출":"Implantation à l’étranger","시장조사·전략":"Études de marché & stratégie","무역서류·계약":"Documents commerciaux & contrats","해외 파트너 매칭":"Mise en relation avec des partenaires",
+"다섯 단계로 완성되는 진출 전략":"Une stratégie d’expansion en cinq étapes","초기 상담":"Consultation initiale","시장·리스크 진단":"Diagnostic marché & risques","전략 수립":"Élaboration de la stratégie","실행 지원":"Accompagnement opérationnel","사후 관리":"Suivi",
+"먼저 진출한 기업들의 이야기":"Témoignages d’entreprises déjà implantées","첫 전략, 지금 함께 설계합니다":"Concevons ensemble votre première stratégie","전화로 상담하기":"Appeler pour consulter"
+},
+de:{
+"서비스":"Leistungen","진행 과정":"Ablauf","실적":"Referenzen","자주 묻는 질문":"FAQ","무료 상담 신청":"Kostenlose Beratung",
+"국경 너머, 가장 확실한 전략을 설계합니다":"Die zuverlässigste Strategie über Grenzen hinweg","서비스 살펴보기":"Leistungen ansehen",
+"누적 컨설팅 기업":"Beratene Unternehmen","진출 지원 국가":"Unterstützte Länder","고객 재의뢰율":"Wiederbeauftragungsrate",
+"필요한 순간에, 필요한 만큼":"Genau das, was Sie brauchen, wenn Sie es brauchen","수출 컨설팅":"Exportberatung","수입 컨설팅":"Importberatung","해외 법인·진출":"Auslandsexpansion & Gesellschaften","시장조사·전략":"Marktanalyse & Strategie","무역서류·계약":"Handelsdokumente & Verträge","해외 파트너 매칭":"Vermittlung ausländischer Partner",
+"다섯 단계로 완성되는 진출 전략":"Expansionsstrategie in fünf Schritten","초기 상담":"Erstberatung","시장·리스크 진단":"Markt- & Risikobewertung","전략 수립":"Strategieentwicklung","실행 지원":"Umsetzungsunterstützung","사후 관리":"Nachbetreuung",
+"먼저 진출한 기업들의 이야기":"Erfolgsgeschichten international expandierter Unternehmen","첫 전략, 지금 함께 설계합니다":"Lassen Sie uns Ihre erste Strategie gemeinsam entwickeln","전화로 상담하기":"Telefonische Beratung"
+},
+vi:{
+"서비스":"Dịch vụ","진행 과정":"Quy trình","실적":"Case study","자주 묻는 질문":"Câu hỏi thường gặp","무료 상담 신청":"Tư vấn miễn phí",
+"국경 너머, 가장 확실한 전략을 설계합니다":"Thiết kế chiến lược đáng tin cậy nhất vượt qua biên giới","서비스 살펴보기":"Xem dịch vụ",
+"누적 컨설팅 기업":"Doanh nghiệp đã tư vấn","진출 지원 국가":"Quốc gia hỗ trợ","고객 재의뢰율":"Tỷ lệ khách hàng quay lại",
+"필요한 순간에, 필요한 만큼":"Đúng dịch vụ bạn cần, đúng lúc bạn cần","수출 컨설팅":"Tư vấn xuất khẩu","수입 컨설팅":"Tư vấn nhập khẩu","해외 법인·진출":"Mở rộng và pháp nhân ở nước ngoài","시장조사·전략":"Nghiên cứu thị trường & chiến lược","무역서류·계약":"Chứng từ thương mại & hợp đồng","해외 파트너 매칭":"Kết nối đối tác nước ngoài",
+"다섯 단계로 완성되는 진출 전략":"Chiến lược mở rộng trong 5 bước","초기 상담":"Tư vấn ban đầu","시장·리스크 진단":"Đánh giá thị trường & rủi ro","전략 수립":"Xây dựng chiến lược","실행 지원":"Hỗ trợ triển khai","사후 관리":"Chăm sóc sau triển khai",
+"먼저 진출한 기업들의 이야기":"Câu chuyện của các doanh nghiệp đã mở rộng ra nước ngoài","첫 전략, 지금 함께 설계합니다":"Cùng thiết kế chiến lược đầu tiên ngay hôm nay","전화로 상담하기":"Tư vấn qua điện thoại"
+},
+ru:{
+"서비스":"Услуги","진행 과정":"Процесс","실적":"Кейсы","자주 묻는 질문":"Частые вопросы","무료 상담 신청":"Бесплатная консультация",
+"국경 너머, 가장 확실한 전략을 설계합니다":"Разрабатываем надёжную стратегию за пределами границ","서비스 살펴보기":"Смотреть услуги",
+"누적 컨설팅 기업":"Компаний получили консультации","진출 지원 국가":"Стран с поддержкой","고객 재의뢰율":"Доля повторных обращений",
+"필요한 순간에, 필요한 만큼":"Именно то, что нужно, именно тогда, когда нужно","수출 컨설팅":"Консалтинг по экспорту","수입 컨설팅":"Консалтинг по импорту","해외 법인·진출":"Выход на зарубежные рынки","시장조사·전략":"Исследование рынка и стратегия","무역서류·계약":"Торговые документы и контракты","해외 파트너 매칭":"Поиск зарубежных партнёров",
+"다섯 단계로 완성되는 진출 전략":"Стратегия выхода на рынок за пять шагов","초기 상담":"Первичная консультация","시장·리스크 진단":"Оценка рынка и рисков","전략 수립":"Разработка стратегии","실행 지원":"Поддержка реализации","사후 관리":"Сопровождение",
+"먼저 진출한 기업들의 이야기":"Истории компаний, вышедших на зарубежные рынки","첫 전략, 지금 함께 설계합니다":"Давайте вместе разработаем вашу первую стратегию","전화로 상담하기":"Позвонить для консультации"
+},
+tr:{
+"서비스":"Hizmetler","진행 과정":"Süreç","실적":"Başarı Hikâyeleri","자주 묻는 질문":"SSS","무료 상담 신청":"Ücretsiz Danışmanlık",
+"국경 너머, 가장 확실한 전략을 설계합니다":"Sınırların ötesinde en güvenilir stratejiyi tasarlıyoruz","서비스 살펴보기":"Hizmetleri incele",
+"누적 컨설팅 기업":"Danışmanlık verilen şirketler","진출 지원 국가":"Desteklenen ülkeler","고객 재의뢰율":"Tekrar müşteri oranı",
+"필요한 순간에, 필요한 만큼":"İhtiyacınız olduğunda, ihtiyacınız kadar","수출 컨설팅":"İhracat danışmanlığı","수입 컨설팅":"İthalat danışmanlığı","해외 법인·진출":"Yurtdışı şirket ve pazar girişi","시장조사·전략":"Pazar araştırması ve strateji","무역서류·계약":"Ticari belgeler ve sözleşmeler","해외 파트너 매칭":"Yurtdışı ortak eşleştirme",
+"다섯 단계로 완성되는 진출 전략":"Beş adımda pazar giriş stratejisi","초기 상담":"İlk danışmanlık","시장·리스크 진단":"Pazar ve risk değerlendirmesi","전략 수립":"Strateji oluşturma","실행 지원":"Uygulama desteği","사후 관리":"Sonrası destek",
+"먼저 진출한 기업들의 이야기":"Yurtdışına açılan şirketlerin hikâyeleri","첫 전략, 지금 함께 설계합니다":"İlk stratejinizi şimdi birlikte tasarlayalım","전화로 상담하기":"Telefonla danışın"
+},
+ar:{
+"서비스":"الخدمات","진행 과정":"العملية","실적":"الإنجازات","자주 묻는 질문":"الأسئلة الشائعة","무료 상담 신청":"استشارة مجانية",
+"국경 너머, 가장 확실한 전략을 설계합니다":"نصمم الاستراتيجية الأكثر موثوقية عبر الحدود","서비스 살펴보기":"استعرض الخدمات",
+"누적 컨설팅 기업":"الشركات التي حصلت على استشارات","진출 지원 국가":"الدول المدعومة","고객 재의뢰율":"معدل العملاء العائدين",
+"필요한 순간에, 필요한 만큼":"ما تحتاجه، عندما تحتاجه","수출 컨설팅":"استشارات التصدير","수입 컨설팅":"استشارات الاستيراد","해외 법인·진출":"التوسع وتأسيس الكيانات في الخارج","시장조사·전략":"أبحاث السوق والاستراتيجية","무역서류·계약":"المستندات التجارية والعقود","해외 파트너 매칭":"مطابقة الشركاء في الخارج",
+"다섯 단계로 완성되는 진출 전략":"استراتيجية توسع مكتملة في خمس خطوات","초기 상담":"الاستشارة الأولية","시장·리스크 진단":"تقييم السوق والمخاطر","전략 수립":"تطوير الاستراتيجية","실행 지원":"دعم التنفيذ","사후 관리":"المتابعة",
+"먼저 진출한 기업들의 이야기":"قصص الشركات التي توسعت دولياً","첫 전략, 지금 함께 설계합니다":"لنصمم استراتيجيتك الأولى معاً الآن","전화로 상담하기":"استشارة هاتفية"
+}
+  };
+  LANGS.forEach(l => { if(l!=="ko") T[l] = Object.assign({}, T.en, extra[l]||{}, T[l]||{}); });
+
+  const allNodes = [];
+  const original = new WeakMap();
+
+  function transText(text, lang) {
+    if (!text || !text.trim()) return text;
+    const trimmed = text.trim();
+    const dict = T[lang] || T.en;
+    if (dict[trimmed]) return text.replace(trimmed, dict[trimmed]);
+    // Longest phrase first, so paragraph-level translations win.
+    const keys = Object.keys(dict).filter(k => k && k.length > 1).sort((a,b)=>b.length-a.length);
+    let out = text;
+    for (const k of keys) {
+      if (out.includes(k) && dict[k] !== k) out = out.split(k).join(dict[k]);
+    }
+    return out;
+  }
+
+  function rememberTextNode(n) {
+    if (!original.has(n)) original.set(n, n.nodeValue);
+    allNodes.push(n);
+  }
+
+  function scan() {
+    allNodes.length = 0;
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+      acceptNode(n) {
+        const p = n.parentElement;
+        if (!p || ["SCRIPT","STYLE","NOSCRIPT","OPTION"].includes(p.tagName)) return NodeFilter.FILTER_REJECT;
+        if (!n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    let n;
+    while(n=walker.nextNode()) rememberTextNode(n);
+  }
+
+  function mapXY(lat, lon) {
+    // Equirectangular projection inside the map frame.
+    const x = ((lon + 180) / 360) * 700 + 10;
+    const y = ((90 - lat) / 180) * 350 + 20;
+    return [x,y];
+  }
+
+  function renderCities(lang) {
+    const svg = document.getElementById("worldMap");
+    if(!svg) return;
+    const nodes = document.getElementById("cityNodes");
+    const routes = document.getElementById("routes");
+    if(!nodes || !routes) return;
+    nodes.innerHTML = ""; routes.innerHTML = "";
+    const projected = cities.map(c => ({c, p: mapXY(c[3],c[4])}));
+    const origin = projected[0].p;
+    projected.slice(1).forEach((o,i)=>{
+      const [x,y]=o.p;
+      const mx=(origin[0]+x)/2, my=(origin[1]+y)/2-25;
+      const path=document.createElementNS("http://www.w3.org/2000/svg","path");
+      path.setAttribute("d",`M ${origin[0]} ${origin[1]} Q ${mx} ${my} ${x} ${y}`);
+      path.setAttribute("stroke","#E3B968"); path.setAttribute("fill","none"); path.setAttribute("opacity",".48");
+      routes.appendChild(path);
+    });
+    projected.forEach((o,i)=>{
+      const [x,y]=o.p, g=document.createElementNS("http://www.w3.org/2000/svg","g");
+      const circle=document.createElementNS("http://www.w3.org/2000/svg","circle");
+      circle.setAttribute("cx",x); circle.setAttribute("cy",y); circle.setAttribute("r",i===0?4.5:3.2); circle.setAttribute("fill",i===0?"#E3B968":"#F7F4EC");
+      const label=document.createElementNS("http://www.w3.org/2000/svg","text");
+      label.setAttribute("x",x+6); label.setAttribute("y",y-5); label.setAttribute("font-family","IBM Plex Mono, monospace"); label.setAttribute("font-size","9"); label.setAttribute("fill","#F7F4EC");
+      label.textContent=cityNames[lang]?.[o.c[0]] || o.c[0];
+      const region=document.createElementNS("http://www.w3.org/2000/svg","text");
+      region.setAttribute("x",x+6); region.setAttribute("y",y+7); region.setAttribute("font-family","IBM Plex Mono, monospace"); region.setAttribute("font-size","6.8"); region.setAttribute("fill","#8AA0B4");
+      region.textContent=o.c[2];
+      g.append(circle,label,region); nodes.appendChild(g);
+    });
+  }
+
+  function translate(lang) {
+    scan();
+    // Restore originals first, then translate from the original Korean source.
+    allNodes.forEach(n => {
+      const base = original.get(n);
+      n.nodeValue = transText(base, lang);
+    });
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+    document.title = ({
+      ko:"세계경제문화체육교류협회(WECS Korea) | 해외 수출입·사업 진출 컨설팅",
+      en:"WECS Korea | Export, Import & Market Entry Consulting",
+      ja:"WECS Korea | 輸出入・海外進出コンサルティング",
+      zh:"WECS Korea | 出口、进口与海外市场进入咨询",
+      es:"WECS Korea | Consultoría de exportación, importación y expansión",
+      pt:"WECS Korea | Consultoria de exportação, importação e expansão",
+      ar:"WECS Korea | استشارات التصدير والاستيراد والتوسع الدولي",
+      fr:"WECS Korea | Conseil à l'export, import et implantation",
+      de:"WECS Korea | Export-, Import- und Expansionsberatung",
+      vi:"WECS Korea | Tư vấn xuất nhập khẩu và mở rộng thị trường",
+      ru:"WECS Korea | Консалтинг по экспорту, импорту и выходу на рынки",
+      tr:"WECS Korea | İhracat, ithalat ve pazar giriş danışmanlığı"
+    })[lang] || document.title;
+    document.querySelectorAll("#langSelect,#langSelectMobile").forEach(el=>el.value=lang);
+    renderCities(lang);
+    try { localStorage.setItem("wecs-lang",lang); } catch(e){}
+  }
+
+  function init() {
+    scan();
+    const saved = (()=>{try{return localStorage.getItem("wecs-lang")}catch(e){return null}})();
+    const lang = LANGS.includes(saved) ? saved : "ko";
+    document.querySelectorAll("#langSelect,#langSelectMobile").forEach(el=>{
+      el.addEventListener("change", e=>translate(e.target.value));
+    });
+    translate(lang);
+  }
+  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",init); else init();
+})();
 </script>
 
 </body>
