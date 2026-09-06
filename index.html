@@ -1,457 +1,464 @@
 <!DOCTYPE html>
-<html lang="ko" class="scroll-smooth dark">
+<html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NexusAI — 차세대 비즈니스를 위한 올인원 AI 솔루션</title>
-  <meta name="description" content="NexusAI로 업무 효율을 10배 끌어올리세요. 최첨단 AI 엔진을 통한 지능형 자동화 및 인사이트 제공." />
-  
-  <!-- Favicon -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-          },
-          colors: {
-            brand: {
-              50: '#eef2ff',
-              100: '#e0e7ff',
-              400: '#818cf8',
-              500: '#6366f1',
-              600: '#4f46e5',
-              700: '#4338ca',
-            },
-            accent: {
-              400: '#38bdf8',
-              500: '#0ea5e9',
-            }
-          },
-          animation: {
-            'blob': 'blob 7s infinite',
-            'fade-in': 'fadeIn 0.5s ease-out forwards',
-          },
-          keyframes: {
-            blob: {
-              '0%': { transform: 'translate(0px, 0px) scale(1)' },
-              '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
-              '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
-              '100%': { transform: 'translate(0px, 0px) scale(1)' },
-            },
-            fadeIn: {
-              '0%': { opacity: '0', transform: 'translateY(10px)' },
-              '100%': { opacity: '1', transform: 'translateY(0)' },
-            }
-          }
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>세계경제문화체육교류협회(WECS Korea) | 해외 수출입·사업 진출 컨설팅</title>
+<meta name="description" content="수출, 수입, 해외 법인 설립까지 — 세계경제문화체육교류협회(WECS Korea)가 해외 진출의 전 과정을 하나의 전략으로 연결합니다.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%224%22 fill=%22%2310202F%22/><path d=%22M6 22 L16 9 L26 22%22 stroke=%22%23D9A94F%22 stroke-width=%222.4%22 fill=%22none%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          navy: { DEFAULT: '#10202F', mid: '#1C3550', deep: '#0B1620' },
+          paper: { DEFAULT: '#EFE9DB', soft: '#F7F4EC', line: '#D9CFB6' },
+          brass: { DEFAULT: '#A6702A', light: '#E3B968', dim: '#8C5E24' },
+          ink: '#1B2733',
+        },
+        fontFamily: {
+          serif: ['"Frank Ruhl Libre"', 'Georgia', 'serif'],
+          sans: ['"IBM Plex Sans KR"', '"IBM Plex Sans"', 'sans-serif'],
+          mono: ['"IBM Plex Mono"', 'monospace'],
+        },
       }
     }
-  </script>
+  }
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  }
+  body { background: #EFE9DB; }
+  ::selection { background: #E3B968; color: #10202F; }
 
-  <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 2px solid #A6702A;
+    outline-offset: 2px;
+  }
 
-  <style>
-    .glassmorphism {
-      background: rgba(255, 255, 255, 0.05);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-    }
-    .dark .glass-card {
-      background: rgba(17, 24, 39, 0.7);
-      backdrop-filter: blur(16px);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-    }
-    .light .glass-card {
-      background: rgba(255, 255, 255, 0.85);
-      backdrop-filter: blur(16px);
-      border: 1px solid rgba(0, 0, 0, 0.06);
-    }
-  </style>
+  .route-line {
+    stroke-dasharray: 6 460;
+    stroke-dashoffset: 0;
+    animation: draw-route 2.6s ease-out forwards;
+  }
+  .route-line.d2 { animation-delay: .25s; }
+  .route-line.d3 { animation-delay: .5s; }
+  .route-line.d4 { animation-delay: .75s; }
+  @keyframes draw-route {
+    from { stroke-dashoffset: 460; }
+    to { stroke-dashoffset: 0; }
+  }
+  .route-dot {
+    opacity: 0;
+    animation: dot-in .5s ease-out forwards;
+  }
+  @keyframes dot-in { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: scale(1); } }
+
+  .ledger-row { border-top: 1px solid #D9CFB6; }
+  .ledger-row:last-child { border-bottom: 1px solid #D9CFB6; }
+
+  .accordion-panel { max-height: 0; overflow: hidden; transition: max-height .35s ease; }
+  .accordion-item.is-open .accordion-panel { max-height: 20rem; }
+  .accordion-item .chevron { transition: transform .3s ease; }
+  .accordion-item.is-open .chevron { transform: rotate(180deg); }
+
+  .mobile-menu { max-height: 0; overflow: hidden; transition: max-height .3s ease; }
+  .mobile-menu.is-open { max-height: 24rem; }
+</style>
 </head>
+<body class="font-sans text-ink antialiased">
 
-<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-brand-500 selection:text-white transition-colors duration-300">
+<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-brass focus:text-white focus:px-4 focus:py-2">본문으로 건너뛰기</a>
 
-  <!-- Glow Background Effect -->
-  <div class="fixed inset-0 overflow-hidden pointer-events-none z-0">
-    <div class="absolute -top-40 -left-40 w-96 h-96 bg-brand-600/20 rounded-full blur-[128px] animate-blob"></div>
-    <div class="absolute top-1/3 -right-40 w-96 h-96 bg-accent-500/20 rounded-full blur-[128px] animate-blob animation-delay-2000"></div>
-    <div class="absolute -bottom-40 left-1/3 w-96 h-96 bg-purple-600/20 rounded-full blur-[128px] animate-blob animation-delay-4000"></div>
-  </div>
-
-  <!-- Navbar -->
-  <header class="sticky top-0 z-50 w-full border-b border-slate-800/80 bg-slate-950/70 backdrop-blur-md">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-      <!-- Logo -->
-      <a href="#" class="flex items-center gap-2.5 group">
-        <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-brand-600 to-accent-400 flex items-center justify-center shadow-lg shadow-brand-500/25 group-hover:scale-105 transition">
-          <i data-lucide="zap" class="w-5 h-5 text-white"></i>
-        </div>
-        <span class="font-bold text-xl tracking-tight text-white">Nexus<span class="text-brand-400">AI</span></span>
+<header class="sticky top-0 z-40 bg-navy/95 backdrop-blur border-b border-white/10">
+  <div class="max-w-6xl mx-auto px-6 md:px-10">
+    <div class="h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2">
+        <svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="4" fill="#E3B968"/><path d="M6 22 L16 9 L26 22" stroke="#10202F" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="font-serif text-lg text-paper-soft tracking-tight">WECS KOREA</span>
       </a>
-
-      <!-- Desktop Nav Links -->
-      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
-        <a href="#features" class="hover:text-white transition">주요 기능</a>
-        <a href="#demo" class="hover:text-white transition">라이브 데모</a>
-        <a href="#pricing" class="hover:text-white transition">요금 안내</a>
-        <a href="#faq" class="hover:text-white transition">FAQ</a>
+      <nav class="hidden md:flex items-center gap-8 text-sm text-paper/80">
+        <a href="#services" class="hover:text-brass-light transition-colors">서비스</a>
+        <a href="#process" class="hover:text-brass-light transition-colors">진행 과정</a>
+        <a href="#cases" class="hover:text-brass-light transition-colors">실적</a>
+        <a href="#faq" class="hover:text-brass-light transition-colors">자주 묻는 질문</a>
       </nav>
-
-      <!-- CTA & Mobile Toggle -->
-      <div class="flex items-center gap-4">
-        <a href="#cta" class="hidden sm:inline-flex items-center justify-center px-4 py-2 text-sm font-semibold text-white bg-gradient-to-r from-brand-600 to-brand-500 rounded-lg shadow-md hover:from-brand-500 hover:to-brand-400 transition transform hover:-translate-y-0.5">
-          무료 체험 시작
-        </a>
-        <button id="mobile-menu-btn" class="md:hidden p-2 text-slate-400 hover:text-white">
-          <i data-lucide="menu" class="w-6 h-6"></i>
-        </button>
+      <div class="hidden md:block">
+        <a href="#contact" class="inline-flex items-center gap-1.5 bg-brass-light text-navy text-sm font-semibold px-4 py-2 rounded hover:bg-white transition-colors">무료 상담 신청</a>
       </div>
+      <button id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" class="md:hidden text-paper p-2 -mr-2" aria-label="메뉴 열기">
+        <svg id="menuIconOpen" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg id="menuIconClose" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="hidden"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg>
+      </button>
     </div>
-
-    <!-- Mobile Nav Menu -->
-    <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-6 border-b border-slate-800 bg-slate-900/95">
-      <div class="flex flex-col gap-4 text-base font-medium text-slate-300">
-        <a href="#features" class="mobile-nav-link hover:text-white py-1">주요 기능</a>
-        <a href="#demo" class="mobile-nav-link hover:text-white py-1">라이브 데모</a>
-        <a href="#pricing" class="mobile-nav-link hover:text-white py-1">요금 안내</a>
-        <a href="#faq" class="mobile-nav-link hover:text-white py-1">FAQ</a>
-        <a href="#cta" class="mobile-nav-link text-center w-full py-2.5 text-sm font-semibold text-white bg-brand-600 rounded-lg">
-          무료 체험 시작
-        </a>
-      </div>
+    <div id="mobileMenu" class="mobile-menu md:hidden">
+      <nav class="flex flex-col gap-1 pb-5 text-paper/85 text-sm">
+        <a href="#services" class="py-2.5 border-t border-white/10">서비스</a>
+        <a href="#process" class="py-2.5 border-t border-white/10">진행 과정</a>
+        <a href="#cases" class="py-2.5 border-t border-white/10">실적</a>
+        <a href="#faq" class="py-2.5 border-t border-white/10">자주 묻는 질문</a>
+        <a href="#contact" class="mt-2 inline-flex justify-center bg-brass-light text-navy font-semibold px-4 py-2.5 rounded">무료 상담 신청</a>
+      </nav>
     </div>
-  </header>
+  </div>
+</header>
 
-  <main class="relative z-10">
-    <!-- Hero Section -->
-    <section class="pt-24 pb-20 sm:pt-32 sm:pb-28 text-center px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
-      <!-- Badge -->
-      <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glassmorphism text-xs font-medium text-brand-300 border border-brand-500/30 mb-8 animate-fade-in">
-        <span class="w-2 h-2 rounded-full bg-accent-400 animate-ping"></span>
-        <span>Nexus AI 2.0 정식 릴리즈 — 지금 14일 무료 체험</span>
-      </div>
+<main id="main">
 
-      <!-- Headline -->
-      <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-tight mb-6">
-        반복 업무는 AI에게,<br />
-        <span class="bg-clip-text text-transparent bg-gradient-to-r from-brand-400 via-accent-400 to-purple-400">
-          핵심 비즈니스에만 몰입하세요
-        </span>
+<section id="top" class="bg-navy text-paper-soft">
+  <div class="max-w-6xl mx-auto px-6 md:px-10 pt-16 pb-20 md:pt-24 md:pb-28 grid md:grid-cols-[1.1fr_0.9fr] gap-14 items-center">
+    <div>
+      <p class="font-mono text-xs text-brass-light tracking-wide">EXPORT · IMPORT · MARKET ENTRY ADVISORY</p>
+      <p class="mt-1.5 text-xs text-paper/45">세계경제문화체육교류협회 (World Economy Culture &amp; Sports Exchange Association)</p>
+      <h1 class="font-serif text-4xl md:text-[3.2rem] leading-[1.15] mt-4 max-w-xl">
+        국경 너머, 가장 확실한 전략을 설계합니다
       </h1>
-
-      <!-- Subtitle -->
-      <p class="text-lg sm:text-xl text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed">
-        데이터 분석, 문서 자동화, 고객 응대까지 하나의 플랫폼에서 해결하세요. 복잡한 코드 없이 5분 만에 스마트한 AI 워크플로우가 완성됩니다.
+      <p class="mt-6 text-paper/75 text-base md:text-lg leading-relaxed max-w-lg">
+        수출 바이어 발굴부터 수입 통관, 해외 법인 설립까지. 세계경제문화체육교류협회(WECS Korea)가 해외 진출의 전 과정을 하나의 전략으로 연결해, 처음 국경을 넘는 기업도 흔들림 없이 나아가도록 돕습니다.
       </p>
-
-      <!-- Hero Buttons -->
-      <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
-        <a href="#cta" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 text-base font-semibold text-white bg-gradient-to-r from-brand-600 to-accent-500 rounded-xl shadow-xl shadow-brand-500/20 hover:scale-105 transition duration-200">
-          <span>1분 만에 시작하기</span>
-          <i data-lucide="arrow-right" class="w-4 h-4"></i>
-        </a>
-        <a href="#demo" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 text-base font-semibold text-slate-300 glassmorphism rounded-xl hover:text-white hover:bg-white/10 transition">
-          <i data-lucide="play-circle" class="w-4 h-4 text-accent-400"></i>
-          <span>데모 미리보기</span>
-        </a>
+      <div class="mt-9 flex flex-wrap items-center gap-4">
+        <a href="#contact" class="inline-flex items-center bg-brass-light text-navy font-semibold px-6 py-3.5 rounded hover:bg-white transition-colors">무료 상담 신청</a>
+        <a href="#services" class="inline-flex items-center border border-paper/30 px-6 py-3.5 rounded text-paper/90 hover:border-brass-light hover:text-brass-light transition-colors">서비스 살펴보기</a>
       </div>
-
-      <!-- Social Proof Stats -->
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 pt-12 border-t border-slate-800/80">
+      <div class="mt-12 grid grid-cols-3 gap-6 max-w-md border-t border-white/10 pt-6">
         <div>
-          <div class="text-3xl font-extrabold text-white">99.8%</div>
-          <div class="text-xs sm:text-sm text-slate-400 mt-1">업무 처리 정확도</div>
+          <p class="font-serif text-2xl text-white">340<span class="text-brass-light">+</span></p>
+          <p class="text-xs text-paper/60 mt-1">누적 컨설팅 기업</p>
         </div>
         <div>
-          <div class="text-3xl font-extrabold text-white">10x</div>
-          <div class="text-xs sm:text-sm text-slate-400 mt-1">생산성 향상</div>
+          <p class="font-serif text-2xl text-white">27</p>
+          <p class="text-xs text-paper/60 mt-1">진출 지원 국가</p>
         </div>
         <div>
-          <div class="text-3xl font-extrabold text-white">50만+</div>
-          <div class="text-xs sm:text-sm text-slate-400 mt-1">월간 자동화 태스크</div>
+          <p class="font-serif text-2xl text-white">92%</p>
+          <p class="text-xs text-paper/60 mt-1">고객 재의뢰율</p>
         </div>
-        <div>
-          <div class="text-3xl font-extrabold text-white">4.9 / 5.0</div>
-          <div class="text-xs sm:text-sm text-slate-400 mt-1">고객 만족도</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Interactive AI Demo Section -->
-    <section id="demo" class="py-16 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
-      <div class="glass-card rounded-2xl p-6 sm:p-8 border border-slate-800 shadow-2xl">
-        <div class="flex items-center justify-between pb-4 border-b border-slate-800">
-          <div class="flex items-center gap-2">
-            <div class="w-3 h-3 rounded-full bg-red-500/80"></div>
-            <div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
-            <div class="w-3 h-3 rounded-full bg-green-500/80"></div>
-            <span class="ml-2 text-xs font-mono text-slate-400">nexus-ai-workspace.demo</span>
-          </div>
-          <span class="text-xs px-2.5 py-1 rounded bg-brand-500/10 text-brand-400 font-medium">실시간 대화형 AI</span>
-        </div>
-
-        <div class="mt-6 space-y-4 font-mono text-sm">
-          <div class="flex items-start gap-3 bg-slate-900/60 p-4 rounded-xl border border-slate-800">
-            <i data-lucide="user" class="w-5 h-5 text-slate-400 shrink-0 mt-0.5"></i>
-            <div>
-              <p class="text-slate-300">"이번 분기 매출 데이터를 요약하고 개선 제안 3가지를 정리해 줘."</p>
-            </div>
-          </div>
-
-          <div class="flex items-start gap-3 bg-brand-950/40 p-4 rounded-xl border border-brand-800/40">
-            <i data-lucide="bot" class="w-5 h-5 text-accent-400 shrink-0 mt-0.5"></i>
-            <div class="space-y-2 text-slate-200">
-              <p class="font-semibold text-brand-300">📊 2분기 주요 지표 분석 완료:</p>
-              <ul class="list-disc list-inside space-y-1 text-slate-300 text-xs sm:text-sm">
-                <li>총 매출: <span class="text-green-400 font-bold">1억 2,800만 원 (전기 대비 +24%)</span></li>
-                <li>고객 획득 비용(CAC): 18% 감소 달성</li>
-                <li>리텐션율: 89.4%로 상승세 지속</li>
-              </ul>
-              <p class="text-xs text-slate-400 mt-2">💡 권장 조치: 이탈 위험 고객 대상 사전 알림 자동화 트리거 활성화를 권장합니다.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Features Section -->
-    <section id="features" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-      <div class="text-center max-w-3xl mx-auto mb-16">
-        <h2 class="text-xs sm:text-sm font-bold text-brand-400 tracking-wider uppercase mb-2">Features</h2>
-        <p class="text-3xl sm:text-4xl font-extrabold text-white">모든 팀을 위한 강력한 기능</p>
-        <p class="text-slate-400 mt-4 text-base sm:text-lg">전문 개발 지식 없이도 바로 시작할 수 있도록 직관적인 도구를 제공합니다.</p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-        <!-- Feature 1 -->
-        <div class="glass-card p-8 rounded-2xl border border-slate-800 hover:border-brand-500/50 transition duration-300 group">
-          <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-400 flex items-center justify-center mb-6 group-hover:bg-brand-600 group-hover:text-white transition">
-            <i data-lucide="sparkles" class="w-6 h-6"></i>
-          </div>
-          <h3 class="text-xl font-bold text-white mb-3">스마트 워크플로우 자동화</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">
-            반복되는 이메일 발송, 보고서 생성, 일정 관리를 규칙 기반 AI가 자동으로 처리합니다.
-          </p>
-        </div>
-
-        <!-- Feature 2 -->
-        <div class="glass-card p-8 rounded-2xl border border-slate-800 hover:border-brand-500/50 transition duration-300 group">
-          <div class="w-12 h-12 rounded-xl bg-accent-500/10 text-accent-400 flex items-center justify-center mb-6 group-hover:bg-accent-500 group-hover:text-white transition">
-            <i data-lucide="bar-chart-3" class="w-6 h-6"></i>
-          </div>
-          <h3 class="text-xl font-bold text-white mb-3">실시간 데이터 시각화</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">
-            방대한 엑셀 및 DB 데이터를 업로드하면 클릭 한 번에 경영진 보고용 차트와 인사이트를 도출합니다.
-          </p>
-        </div>
-
-        <!-- Feature 3 -->
-        <div class="glass-card p-8 rounded-2xl border border-slate-800 hover:border-brand-500/50 transition duration-300 group">
-          <div class="w-12 h-12 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center mb-6 group-hover:bg-purple-600 group-hover:text-white transition">
-            <i data-lucide="shield-check" class="w-6 h-6"></i>
-          </div>
-          <h3 class="text-xl font-bold text-white mb-3">엔터프라이즈 보안</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">
-            모든 데이터는 종단간(E2EE) 암호화되며, 고객 데이터는 AI 학습에 절대 활용되지 않습니다.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Pricing Section -->
-    <section id="pricing" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-      <div class="text-center max-w-3xl mx-auto mb-16">
-        <h2 class="text-xs sm:text-sm font-bold text-brand-400 tracking-wider uppercase mb-2">Pricing</h2>
-        <p class="text-3xl sm:text-4xl font-extrabold text-white">합리적인 요금제</p>
-        <p class="text-slate-400 mt-4 text-base">팀의 규모와 요구에 맞게 유연하게 선택하세요.</p>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-        <!-- Starter Plan -->
-        <div class="glass-card p-8 rounded-2xl border border-slate-800 flex flex-col justify-between">
-          <div>
-            <h3 class="text-xl font-bold text-white mb-2">스타터 (Starter)</h3>
-            <p class="text-slate-400 text-sm mb-6">개인 및 프리랜서를 위한 기본 플랜</p>
-            <div class="text-4xl font-black text-white mb-6">₩0 <span class="text-sm font-normal text-slate-400">/ 영구 무료</span></div>
-            <ul class="space-y-3 text-sm text-slate-300 mb-8">
-              <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-brand-400"></i> 월 1,000건 AI 호출</li>
-              <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-brand-400"></i> 기본 템플릿 10종</li>
-              <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-brand-400"></i> 커뮤니티 지원</li>
-            </ul>
-          </div>
-          <a href="#cta" class="w-full py-3 text-center text-sm font-semibold text-slate-200 glassmorphism rounded-xl hover:bg-white/10 transition">
-            무료로 시작하기
-          </a>
-        </div>
-
-        <!-- Pro Plan (Featured) -->
-        <div class="glass-card p-8 rounded-2xl border-2 border-brand-500 shadow-2xl relative flex flex-col justify-between bg-slate-900/90">
-          <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-3 py-1 bg-brand-600 text-white text-xs font-bold rounded-full uppercase tracking-wide">
-            Most Popular
-          </div>
-          <div>
-            <h3 class="text-xl font-bold text-white mb-2">프로 (Pro)</h3>
-            <p class="text-slate-400 text-sm mb-6">성장하는 스타트업 및 소규모 팀 추천</p>
-            <div class="text-4xl font-black text-white mb-6">₩29,000 <span class="text-sm font-normal text-slate-400">/ 월</span></div>
-            <ul class="space-y-3 text-sm text-slate-300 mb-8">
-              <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-accent-400"></i> 무제한 AI 태스크 자동화</li>
-              <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-accent-400"></i> 실시간 DB & 슬랙 연동</li>
-              <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-accent-400"></i> 고급 통계 대시보드</li>
-              <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-accent-400"></i> 우선 기술 지원</li>
-            </ul>
-          </div>
-          <a href="#cta" class="w-full py-3 text-center text-sm font-semibold text-white bg-gradient-to-r from-brand-600 to-accent-500 rounded-xl hover:opacity-90 transition">
-            14일 무료 체험 시작
-          </a>
-        </div>
-
-        <!-- Enterprise Plan -->
-        <div class="glass-card p-8 rounded-2xl border border-slate-800 flex flex-col justify-between">
-          <div>
-            <h3 class="text-xl font-bold text-white mb-2">엔터프라이즈 (Enterprise)</h3>
-            <p class="text-slate-400 text-sm mb-6">대규모 기업 및 맞춤형 커스텀 모델</p>
-            <div class="text-4xl font-black text-white mb-6">맞춤 견적</div>
-            <ul class="space-y-3 text-sm text-slate-300 mb-8">
-              <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-brand-400"></i> 사내 전용 격리 LLM 구축</li>
-              <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-brand-400"></i> 99.99% SLA 보장</li>
-              <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-brand-400"></i> 전담 계정 매니저(CSM)</li>
-            </ul>
-          </div>
-          <a href="#cta" class="w-full py-3 text-center text-sm font-semibold text-slate-200 glassmorphism rounded-xl hover:bg-white/10 transition">
-            영업팀 문의하기
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ Section -->
-    <section id="faq" class="py-20 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
-      <div class="text-center mb-12">
-        <h2 class="text-3xl font-extrabold text-white">자주 묻는 질문 (FAQ)</h2>
-      </div>
-
-      <div class="space-y-4">
-        <details class="glass-card p-5 rounded-xl border border-slate-800 cursor-pointer group">
-          <summary class="font-semibold text-white flex justify-between items-center list-none">
-            <span>무료 체험 기간 동안 모든 기능을 사용할 수 있나요?</span>
-            <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 group-open:rotate-180 transition"></i>
-          </summary>
-          <p class="text-slate-400 text-sm mt-3 leading-relaxed">
-            네, 신용카드 등록 없이도 14일 동안 프로(Pro) 플랜의 모든 기능을 무제한으로 체험해보실 수 있습니다.
-          </p>
-        </details>
-
-        <details class="glass-card p-5 rounded-xl border border-slate-800 cursor-pointer group">
-          <summary class="font-semibold text-white flex justify-between items-center list-none">
-            <span>회사 내부 데이터가 AI 모델 학습에 사용되나요?</span>
-            <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 group-open:rotate-180 transition"></i>
-          </summary>
-          <p class="text-slate-400 text-sm mt-3 leading-relaxed">
-            절대 사용되지 않습니다. Nexus AI는 기업용 보안 규격(SOC2, ISO27001 준수)에 맞춰 엄격한 데이터 격리 및 비저장 원칙을 적용합니다.
-          </p>
-        </details>
-
-        <details class="glass-card p-5 rounded-xl border border-slate-800 cursor-pointer group">
-          <summary class="font-semibold text-white flex justify-between items-center list-none">
-            <span>언제든지 요금제를 해지할 수 있나요?</span>
-            <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 group-open:rotate-180 transition"></i>
-          </summary>
-          <p class="text-slate-400 text-sm mt-3 leading-relaxed">
-            네, 약정 없이 언제든 대시보드 설정에서 클릭 한 번으로 간편하게 해지 및 다운그레이드가 가능합니다.
-          </p>
-        </details>
-      </div>
-    </section>
-
-    <!-- Lead Capture / CTA Section -->
-    <section id="cta" class="py-20 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
-      <div class="relative overflow-hidden rounded-3xl bg-gradient-to-r from-brand-600 via-indigo-600 to-accent-600 p-8 sm:p-14 text-center shadow-2xl">
-        <h2 class="text-3xl sm:text-5xl font-extrabold text-white mb-4">
-          지금 바로 업무 자동화를 경험하세요
-        </h2>
-        <p class="text-brand-100 max-w-xl mx-auto text-base sm:text-lg mb-8">
-          이메일 주소를 남겨주시면 무료 크레딧과 얼리액세스 가이드를 즉시 보내드립니다.
-        </p>
-
-        <!-- Form -->
-        <form id="lead-form" class="max-w-md mx-auto flex flex-col sm:flex-row gap-3">
-          <input 
-            type="email" 
-            id="email-input"
-            required
-            placeholder="name@company.com" 
-            class="flex-1 px-4 py-3.5 rounded-xl bg-white/90 text-slate-900 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-white text-sm"
-          />
-          <button 
-            type="submit" 
-            class="px-6 py-3.5 bg-slate-950 hover:bg-slate-900 text-white font-semibold rounded-xl text-sm transition shadow-lg shrink-0">
-            사전 신청하기
-          </button>
-        </form>
-        <p id="form-message" class="text-xs text-brand-100 mt-3 hidden">🎉 사전 신청이 완료되었습니다! 확인 메일을 보내드렸습니다.</p>
-      </div>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="border-t border-slate-800/80 bg-slate-950 py-12 px-4 sm:px-6 lg:px-8">
-    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6 text-sm text-slate-500">
-      <div class="flex items-center gap-2">
-        <span class="font-bold text-white">NexusAI</span>
-        <span>© 2026 Nexus AI Inc. All rights reserved.</span>
-      </div>
-      <div class="flex gap-6">
-        <a href="#" class="hover:text-slate-400 transition">개인정보처리방침</a>
-        <a href="#" class="hover:text-slate-400 transition">이용약관</a>
-        <a href="https://github.com/ljy825-tech/LANDING_PAGE" target="_blank" class="hover:text-slate-400 transition flex items-center gap-1">
-          <i data-lucide="github" class="w-4 h-4"></i> GitHub
-        </a>
       </div>
     </div>
-  </footer>
 
-  <!-- Scripts -->
-  <script>
-    // Initialize Lucide Icons
-    lucide.createIcons();
+    <div class="bg-navy-mid/60 border border-white/10 rounded-lg p-6 md:p-7">
+      <p class="font-mono text-[11px] text-paper/50 mb-4">MARKET ENTRY REFERENCE — SEOUL OUTBOUND</p>
+      <svg viewBox="0 0 340 260" class="w-full h-auto" role="img" aria-label="서울에서 호치민, 타슈켄트, 상파울루, 로스앤젤레스로 이어지는 해외 진출 사례 다이어그램">
+        <g stroke="#3A4E62" stroke-width="1" opacity="0.5">
+          <line x1="0" y1="40" x2="340" y2="40"/>
+          <line x1="0" y1="110" x2="340" y2="110"/>
+          <line x1="0" y1="180" x2="340" y2="180"/>
+        </g>
+        <circle cx="40" cy="230" r="5" fill="#E3B968"/>
+        <text x="52" y="234" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F7F4EC">SEOUL, KR</text>
 
-    // Mobile Menu Toggle
-    const mobileBtn = document.getElementById('mobile-menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-    mobileBtn.addEventListener('click', () => {
-      mobileMenu.classList.toggle('hidden');
+        <path class="route-line d1" d="M40 226 C 90 160, 130 100, 170 45" stroke="#E3B968" stroke-width="1.6" fill="none"/>
+        <circle class="route-dot" style="animation-delay:1.6s" cx="170" cy="45" r="4" fill="#F7F4EC"/>
+        <text x="180" y="48" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F7F4EC">HO CHI MINH</text>
+        <text x="180" y="60" font-family="IBM Plex Mono, monospace" font-size="9" fill="#8AA0B4">SOUTHEAST ASIA</text>
+
+        <path class="route-line d2" d="M40 224 C 70 170, 90 110, 95 62" stroke="#E3B968" stroke-width="1.6" fill="none" opacity="0.85"/>
+        <circle class="route-dot" style="animation-delay:1.85s" cx="95" cy="62" r="4" fill="#F7F4EC"/>
+        <text x="4" y="52" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F7F4EC">TASHKENT</text>
+        <text x="4" y="65" font-family="IBM Plex Mono, monospace" font-size="9" fill="#8AA0B4">CENTRAL ASIA</text>
+
+        <path class="route-line d3" d="M40 222 C 100 205, 180 190, 250 150" stroke="#E3B968" stroke-width="1.6" fill="none" opacity="0.75"/>
+        <circle class="route-dot" style="animation-delay:2.1s" cx="250" cy="150" r="4" fill="#F7F4EC"/>
+        <text x="258" y="147" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F7F4EC">SAO PAULO</text>
+        <text x="258" y="160" font-family="IBM Plex Mono, monospace" font-size="9" fill="#8AA0B4">SOUTH AMERICA</text>
+
+        <path class="route-line d4" d="M40 220 C 110 195, 200 130, 292 108" stroke="#E3B968" stroke-width="1.6" fill="none" opacity="0.65"/>
+        <circle class="route-dot" style="animation-delay:2.35s" cx="292" cy="108" r="4" fill="#F7F4EC"/>
+        <text x="222" y="97" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F7F4EC">LOS ANGELES</text>
+        <text x="222" y="123" font-family="IBM Plex Mono, monospace" font-size="9" fill="#8AA0B4">AMERICAS</text>
+      </svg>
+      <div class="mt-4 pt-4 border-t border-white/10 font-mono text-[11px] text-paper/45 flex justify-between">
+        <span>REF. WECS-2026-EXP</span>
+        <span>4 MARKETS IN PROGRESS</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-paper border-b border-paper-line">
+  <div class="max-w-6xl mx-auto px-6 md:px-10 py-10 grid grid-cols-2 md:grid-cols-4 gap-6">
+    <div>
+      <p class="font-serif text-2xl text-navy">4.5개월</p>
+      <p class="text-sm text-ink/60 mt-1">평균 시장 진입 기간 단축</p>
+    </div>
+    <div>
+      <p class="font-serif text-2xl text-navy">120건+</p>
+      <p class="text-sm text-ink/60 mt-1">해외 법인 설립 지원</p>
+    </div>
+    <div>
+      <p class="font-serif text-2xl text-navy">6개 대륙</p>
+      <p class="text-sm text-ink/60 mt-1">파트너 네트워크 보유</p>
+    </div>
+    <div>
+      <p class="font-serif text-2xl text-navy">15년</p>
+      <p class="text-sm text-ink/60 mt-1">무역·통관 실무 경력</p>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="bg-paper">
+  <div class="max-w-6xl mx-auto px-6 md:px-10 py-20 md:py-24">
+    <div class="max-w-lg">
+      <h2 class="font-serif text-3xl text-navy">필요한 순간에, 필요한 만큼</h2>
+      <p class="mt-4 text-ink/70 leading-relaxed">
+        수출 한 건의 서류 검토부터 해외 법인 설립 전 과정까지, 기업의 진출 단계에 맞춰 필요한 서비스만 선택해 진행할 수 있습니다.
+      </p>
+    </div>
+
+    <div class="mt-12 grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-paper-line border border-paper-line">
+      <div class="bg-paper-soft p-7">
+        <div class="flex items-center gap-3">
+          <span class="font-mono text-xs text-brass border border-brass/40 rounded px-1.5 py-0.5">EXP</span>
+          <h3 class="font-serif text-lg text-navy">수출 컨설팅</h3>
+        </div>
+        <p class="mt-3 text-sm text-ink/65 leading-relaxed">해외 바이어 발굴, 수출 서류·통관 대행, 무역보험 및 대금 회수 리스크 관리까지 지원합니다.</p>
+      </div>
+      <div class="bg-paper-soft p-7">
+        <div class="flex items-center gap-3">
+          <span class="font-mono text-xs text-brass border border-brass/40 rounded px-1.5 py-0.5">IMP</span>
+          <h3 class="font-serif text-lg text-navy">수입 컨설팅</h3>
+        </div>
+        <p class="mt-3 text-sm text-ink/65 leading-relaxed">해외 소싱처 발굴, 관세율 분석, 통관·검역 대응, 원산지 관리까지 실무를 함께 처리합니다.</p>
+      </div>
+      <div class="bg-paper-soft p-7">
+        <div class="flex items-center gap-3">
+          <span class="font-mono text-xs text-brass border border-brass/40 rounded px-1.5 py-0.5">ENT</span>
+          <h3 class="font-serif text-lg text-navy">해외 법인·진출</h3>
+        </div>
+        <p class="mt-3 text-sm text-ink/65 leading-relaxed">현지 법인·지사 설립, 진출 방식 결정, 인허가 취득까지 설립 전 과정을 대행합니다.</p>
+      </div>
+      <div class="bg-paper-soft p-7">
+        <div class="flex items-center gap-3">
+          <span class="font-mono text-xs text-brass border border-brass/40 rounded px-1.5 py-0.5">MKT</span>
+          <h3 class="font-serif text-lg text-navy">시장조사·전략</h3>
+        </div>
+        <p class="mt-3 text-sm text-ink/65 leading-relaxed">타깃 국가의 시장성과 경쟁 구도를 분석하고, 유통망과 진입 전략을 구체적으로 설계합니다.</p>
+      </div>
+      <div class="bg-paper-soft p-7">
+        <div class="flex items-center gap-3">
+          <span class="font-mono text-xs text-brass border border-brass/40 rounded px-1.5 py-0.5">DOC</span>
+          <h3 class="font-serif text-lg text-navy">무역서류·계약</h3>
+        </div>
+        <p class="mt-3 text-sm text-ink/65 leading-relaxed">수출입 계약서 검토, 인코텀즈 자문, 원산지증명서 등 필수 서류 작성을 대행합니다.</p>
+      </div>
+      <div class="bg-paper-soft p-7">
+        <div class="flex items-center gap-3">
+          <span class="font-mono text-xs text-brass border border-brass/40 rounded px-1.5 py-0.5">PTN</span>
+          <h3 class="font-serif text-lg text-navy">해외 파트너 매칭</h3>
+        </div>
+        <p class="mt-3 text-sm text-ink/65 leading-relaxed">현지 에이전트·유통사를 발굴하고 실사한 뒤, 계약 협상까지 곁에서 지원합니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="process" class="bg-navy text-paper-soft">
+  <div class="max-w-6xl mx-auto px-6 md:px-10 py-20 md:py-24">
+    <div class="max-w-lg">
+      <h2 class="font-serif text-3xl">다섯 단계로 완성되는 진출 전략</h2>
+      <p class="mt-4 text-paper/65 leading-relaxed">
+        상담부터 사후 관리까지, 정해진 순서를 따라 진행되기 때문에 다음 단계가 언제나 명확합니다.
+      </p>
+    </div>
+
+    <div class="mt-14 grid md:grid-cols-5 gap-8 md:gap-4 relative">
+      <div class="hidden md:block absolute top-5 left-[10%] right-[10%] h-px bg-white/15"></div>
+
+      <div class="relative">
+        <div class="w-10 h-10 rounded-full bg-navy border-2 border-brass-light flex items-center justify-center font-mono text-sm text-brass-light">1</div>
+        <h3 class="font-serif text-base mt-4">초기 상담</h3>
+        <p class="text-sm text-paper/60 mt-2 leading-relaxed">사업 현황과 목표 국가, 예상 일정을 함께 확인합니다.</p>
+      </div>
+      <div class="relative">
+        <div class="w-10 h-10 rounded-full bg-navy border-2 border-brass-light flex items-center justify-center font-mono text-sm text-brass-light">2</div>
+        <h3 class="font-serif text-base mt-4">시장·리스크 진단</h3>
+        <p class="text-sm text-paper/60 mt-2 leading-relaxed">타깃 시장을 조사하고 리스크 분석 보고서를 제공합니다.</p>
+      </div>
+      <div class="relative">
+        <div class="w-10 h-10 rounded-full bg-navy border-2 border-brass-light flex items-center justify-center font-mono text-sm text-brass-light">3</div>
+        <h3 class="font-serif text-base mt-4">전략 수립</h3>
+        <p class="text-sm text-paper/60 mt-2 leading-relaxed">수출·법인·파트너십 중 방식을 정하고 실행 로드맵을 설계합니다.</p>
+      </div>
+      <div class="relative">
+        <div class="w-10 h-10 rounded-full bg-navy border-2 border-brass-light flex items-center justify-center font-mono text-sm text-brass-light">4</div>
+        <h3 class="font-serif text-base mt-4">실행 지원</h3>
+        <p class="text-sm text-paper/60 mt-2 leading-relaxed">서류, 통관, 법인 설립 등 실무를 직접 대행합니다.</p>
+      </div>
+      <div class="relative">
+        <div class="w-10 h-10 rounded-full bg-navy border-2 border-brass-light flex items-center justify-center font-mono text-sm text-brass-light">5</div>
+        <h3 class="font-serif text-base mt-4">사후 관리</h3>
+        <p class="text-sm text-paper/60 mt-2 leading-relaxed">정기 리포트와 리스크 모니터링으로 진출 이후를 지킵니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cases" class="bg-paper">
+  <div class="max-w-6xl mx-auto px-6 md:px-10 py-20 md:py-24">
+    <div class="max-w-lg">
+      <h2 class="font-serif text-3xl text-navy">먼저 진출한 기업들의 이야기</h2>
+      <p class="mt-4 text-ink/70 leading-relaxed">업종과 목적지는 다르지만, 같은 방식으로 진출 리스크를 줄였습니다.</p>
+    </div>
+
+    <div class="mt-12 grid md:grid-cols-3 gap-8">
+      <div class="border-t-2 border-navy pt-5">
+        <p class="font-mono text-xs text-brass">CASE — COSMETICS / VIETNAM</p>
+        <p class="mt-3 font-serif text-lg text-navy leading-snug">화장품 제조사, 베트남 수출 첫해 매출 12억 원 달성</p>
+        <p class="mt-3 text-sm text-ink/65 leading-relaxed">현지 바이어 발굴과 통관 서류 정비를 동시에 진행해, 계약 체결까지 걸리는 시간을 절반으로 줄였습니다.</p>
+      </div>
+      <div class="border-t-2 border-navy pt-5">
+        <p class="font-mono text-xs text-brass">CASE — AUTO PARTS / POLAND</p>
+        <p class="mt-3 font-serif text-lg text-navy leading-snug">자동차 부품사, 폴란드 현지 법인 4개월 만에 설립</p>
+        <p class="mt-3 text-sm text-ink/65 leading-relaxed">현지 인허가 절차를 사전에 정리해, 통상 8개월 걸리던 법인 설립 기간을 단축했습니다.</p>
+      </div>
+      <div class="border-t-2 border-navy pt-5">
+        <p class="font-mono text-xs text-brass">CASE — FOOD / MIDDLE EAST</p>
+        <p class="mt-3 font-serif text-lg text-navy leading-snug">식품 유통사, 중동 수입 규제 대응으로 통관 지연 해소</p>
+        <p class="mt-3 text-sm text-ink/65 leading-relaxed">할랄 인증과 라벨링 규정을 사전 검토해 반복되던 통관 보류 문제를 해결했습니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="bg-paper-soft border-t border-paper-line">
+  <div class="max-w-6xl mx-auto px-6 md:px-10 py-20 md:py-24">
+    <div class="grid md:grid-cols-[0.8fr_1.2fr] gap-12">
+      <div>
+        <h2 class="font-serif text-3xl text-navy">자주 묻는 질문</h2>
+        <p class="mt-4 text-ink/70 leading-relaxed">더 궁금한 점은 상담 신청 후 담당 컨설턴트에게 바로 물어보실 수 있습니다.</p>
+      </div>
+
+      <div class="divide-y divide-paper-line border-t border-b border-paper-line">
+        <div class="accordion-item py-1">
+          <button class="faq-trigger w-full flex items-center justify-between text-left py-4" aria-expanded="false">
+            <span class="font-medium text-navy pr-4">컨설팅 비용은 어떻게 책정되나요?</span>
+            <svg class="chevron shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A6702A" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="accordion-panel">
+            <p class="pb-5 pr-8 text-sm text-ink/65 leading-relaxed">진출 국가, 업종, 필요한 서비스 범위에 따라 견적이 달라집니다. 초기 상담에서 현황을 파악한 뒤 항목별 견적서를 제공해 드립니다.</p>
+          </div>
+        </div>
+        <div class="accordion-item py-1">
+          <button class="faq-trigger w-full flex items-center justify-between text-left py-4" aria-expanded="false">
+            <span class="font-medium text-navy pr-4">특정 국가나 업종에 특화되어 있나요?</span>
+            <svg class="chevron shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A6702A" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="accordion-panel">
+            <p class="pb-5 pr-8 text-sm text-ink/65 leading-relaxed">동남아, 유럽, 중동 등 27개국 네트워크를 보유하고 있으며 제조, 식품, 뷰티, 부품 등 업종별 담당 컨설턴트가 배정됩니다.</p>
+          </div>
+        </div>
+        <div class="accordion-item py-1">
+          <button class="faq-trigger w-full flex items-center justify-between text-left py-4" aria-expanded="false">
+            <span class="font-medium text-navy pr-4">계약 전에 무료 상담이 가능한가요?</span>
+            <svg class="chevron shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A6702A" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="accordion-panel">
+            <p class="pb-5 pr-8 text-sm text-ink/65 leading-relaxed">네, 첫 상담은 무료로 진행됩니다. 사업 현황과 목표를 공유해 주시면 진출 방향에 대한 초기 의견을 드립니다.</p>
+          </div>
+        </div>
+        <div class="accordion-item py-1">
+          <button class="faq-trigger w-full flex items-center justify-between text-left py-4" aria-expanded="false">
+            <span class="font-medium text-navy pr-4">소규모 기업도 지원받을 수 있나요?</span>
+            <svg class="chevron shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A6702A" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="accordion-panel">
+            <p class="pb-5 pr-8 text-sm text-ink/65 leading-relaxed">가능합니다. 소규모 기업을 위해 서류 대행 등 필요한 항목만 선택하는 부분 컨설팅도 제공합니다.</p>
+          </div>
+        </div>
+        <div class="accordion-item py-1">
+          <button class="faq-trigger w-full flex items-center justify-between text-left py-4" aria-expanded="false">
+            <span class="font-medium text-navy pr-4">통관, 서류 같은 실무 대행까지 맡길 수 있나요?</span>
+            <svg class="chevron shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A6702A" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="accordion-panel">
+            <p class="pb-5 pr-8 text-sm text-ink/65 leading-relaxed">네, 계약서 검토와 통관 서류 작성, 원산지증명서 발급 등 실무 대행까지 함께 진행할 수 있습니다.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="bg-navy text-paper-soft">
+  <div class="max-w-6xl mx-auto px-6 md:px-10 py-20 md:py-24 grid md:grid-cols-[1fr_1fr] gap-14 items-start">
+    <div>
+      <h2 class="font-serif text-3xl">첫 전략, 지금 함께 설계합니다</h2>
+      <p class="mt-4 text-paper/65 leading-relaxed max-w-md">
+        전화나 이메일로 연락 주시면 사업 현황과 목표 국가를 먼저 들은 뒤, 1영업일 이내에 담당 컨설턴트가 다시 연락드립니다.
+      </p>
+      <div class="mt-10 space-y-3 font-mono text-sm text-paper/55">
+        <p>TEL &nbsp;&nbsp; 02-749-5086</p>
+        <p>FAX &nbsp;&nbsp; 02-749-5086</p>
+        <p>M &nbsp;&nbsp;&nbsp;&nbsp; 010-9077-4288</p>
+        <p>MAIL &nbsp; leeks566@naver.com</p>
+        <p>ADDR &nbsp; 서울특별시 용산구 한남대로 150-9, 베트남대사관무역부 1층 (04417)</p>
+      </div>
+    </div>
+
+    <div class="bg-navy-mid/50 border border-white/10 rounded-lg p-6 md:p-8">
+      <p class="font-mono text-xs text-brass-light">CONSULTING AREAS</p>
+      <ul class="mt-4 divide-y divide-white/10 text-sm text-paper/75">
+        <li class="py-3">수출 컨설팅</li>
+        <li class="py-3">수입 컨설팅</li>
+        <li class="py-3">해외 법인·진출</li>
+        <li class="py-3">시장조사·전략</li>
+        <li class="py-3">무역서류·계약</li>
+        <li class="py-3">해외 파트너 매칭</li>
+      </ul>
+      <a href="tel:02-749-5086" class="mt-6 block text-center w-full bg-brass-light text-navy font-semibold py-3 rounded hover:bg-white transition-colors">전화로 상담하기</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="bg-navy-deep text-paper/50 border-t border-white/10">
+  <div class="max-w-6xl mx-auto px-6 md:px-10 py-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+    <div class="flex items-center gap-2">
+      <svg width="18" height="18" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="4" fill="#E3B968"/><path d="M6 22 L16 9 L26 22" stroke="#10202F" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="font-serif text-sm text-paper/70">WECS KOREA · 세계경제문화체육교류협회</span>
+    </div>
+    <p class="text-xs">서울특별시 용산구 한남대로 150-9, 베트남대사관무역부 1층 (04417) · 회장 이군식</p>
+    <p class="text-xs">© 2026 World Economy Culture &amp; Sports Exchange Association. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const iconOpen = document.getElementById('menuIconOpen');
+  const iconClose = document.getElementById('menuIconClose');
+  menuBtn.addEventListener('click', () => {
+    const isOpen = mobileMenu.classList.toggle('is-open');
+    menuBtn.setAttribute('aria-expanded', String(isOpen));
+    iconOpen.classList.toggle('hidden', isOpen);
+    iconClose.classList.toggle('hidden', !isOpen);
+  });
+  mobileMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      mobileMenu.classList.remove('is-open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      iconOpen.classList.remove('hidden');
+      iconClose.classList.add('hidden');
     });
+  });
 
-    document.querySelectorAll('.mobile-nav-link').forEach(link => {
-      link.addEventListener('click', () => {
-        mobileMenu.classList.add('hidden');
-      });
+  document.querySelectorAll('.faq-trigger').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.accordion-item');
+      const nowOpen = !item.classList.contains('is-open');
+      item.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', String(nowOpen));
     });
+  });
+</script>
 
-    // Lead Form Submission Interactivity
-    const form = document.getElementById('lead-form');
-    const formMessage = document.getElementById('form-message');
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const email = document.getElementById('email-input').value;
-      if (email) {
-        formMessage.classList.remove('hidden');
-        form.reset();
-      }
-    });
-  </script>
 </body>
 </html>
