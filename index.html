@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>세계경제문화체육교류협회(WECS Korea) | 해외 수출입·사업 진출 컨설팅</title>
+<title data-i18n="meta_title">세계경제문화체육교류협회(WECS Korea) | 해외 수출입·사업 진출 컨설팅</title>
 <meta name="description" content="수출, 수입, 해외 법인 설립까지 — 세계경제문화체육교류협회(WECS Korea)가 해외 진출의 전 과정을 하나의 전략으로 연결합니다.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%224%22 fill=%22%2310202F%22/><path d=%22M6 22 L16 9 L26 22%22 stroke=%22%23D9A94F%22 stroke-width=%222.4%22 fill=%22none%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -61,21 +61,21 @@
   }
   @keyframes dot-in { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: scale(1); } }
 
-  .ledger-row { border-top: 1px solid #D9CFB6; }
-  .ledger-row:last-child { border-bottom: 1px solid #D9CFB6; }
-
   .accordion-panel { max-height: 0; overflow: hidden; transition: max-height .35s ease; }
   .accordion-item.is-open .accordion-panel { max-height: 20rem; }
   .accordion-item .chevron { transition: transform .3s ease; }
   .accordion-item.is-open .chevron { transform: rotate(180deg); }
 
   .mobile-menu { max-height: 0; overflow: hidden; transition: max-height .3s ease; }
-  .mobile-menu.is-open { max-height: 24rem; }
+  .mobile-menu.is-open { max-height: 28rem; }
+  
+  [dir="rtl"] { text-align: right; }
+  [dir="rtl"] .chevron { transform: scaleX(-1); }
 </style>
 </head>
 <body class="font-sans text-ink antialiased">
 
-<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-brass focus:text-white focus:px-4 focus:py-2">본문으로 건너뛰기</a>
+<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-brass focus:text-white focus:px-4 focus:py-2" data-i18n="skip_to_content">본문으로 건너뛰기</a>
 
 <header class="sticky top-0 z-40 bg-navy/95 backdrop-blur border-b border-white/10">
   <div class="max-w-6xl mx-auto px-6 md:px-10">
@@ -85,14 +85,27 @@
         <span class="font-serif text-lg text-paper-soft tracking-tight">WECS KOREA</span>
       </a>
       <nav class="hidden md:flex items-center gap-8 text-sm text-paper/80">
-        <a href="#services" class="hover:text-brass-light transition-colors">서비스</a>
-        <a href="#process" class="hover:text-brass-light transition-colors">진행 과정</a>
-        <a href="#cases" class="hover:text-brass-light transition-colors">실적</a>
-        <a href="#faq" class="hover:text-brass-light transition-colors">자주 묻는 질문</a>
+        <a href="#services" class="hover:text-brass-light transition-colors" data-i18n="nav_services">서비스</a>
+        <a href="#process" class="hover:text-brass-light transition-colors" data-i18n="nav_process">진행 과정</a>
+        <a href="#cases" class="hover:text-brass-light transition-colors" data-i18n="nav_cases">실적</a>
+        <a href="#faq" class="hover:text-brass-light transition-colors" data-i18n="nav_faq">자주 묻는 질문</a>
       </nav>
-      <div class="hidden md:block">
-        <a href="#contact" class="inline-flex items-center gap-1.5 bg-brass-light text-navy text-sm font-semibold px-4 py-2 rounded hover:bg-white transition-colors">무료 상담 신청</a>
+      
+      <div class="hidden md:flex items-center gap-4">
+        <select id="langSelect" class="bg-navy-mid text-paper-soft text-xs border border-white/20 rounded px-2.5 py-1.5 focus:outline-none focus:border-brass-light">
+          <option value="ko">한국어</option>
+          <option value="en">English</option>
+          <option value="zh">中文</option>
+          <option value="pt">Português (BR)</option>
+          <option value="vi">Tiếng Việt</option>
+          <option value="es">Español</option>
+          <option value="ar">العربية</option>
+          <option value="tr">Türkçe</option>
+          <option value="el">Ελληνικά</option>
+        </select>
+        <a href="#contact" class="inline-flex items-center gap-1.5 bg-brass-light text-navy text-sm font-semibold px-4 py-2 rounded hover:bg-white transition-colors" data-i18n="btn_free_consult">무료 상담 신청</a>
       </div>
+
       <button id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" class="md:hidden text-paper p-2 -mr-2" aria-label="메뉴 열기">
         <svg id="menuIconOpen" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         <svg id="menuIconClose" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="hidden"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg>
@@ -100,11 +113,25 @@
     </div>
     <div id="mobileMenu" class="mobile-menu md:hidden">
       <nav class="flex flex-col gap-1 pb-5 text-paper/85 text-sm">
-        <a href="#services" class="py-2.5 border-t border-white/10">서비스</a>
-        <a href="#process" class="py-2.5 border-t border-white/10">진행 과정</a>
-        <a href="#cases" class="py-2.5 border-t border-white/10">실적</a>
-        <a href="#faq" class="py-2.5 border-t border-white/10">자주 묻는 질문</a>
-        <a href="#contact" class="mt-2 inline-flex justify-center bg-brass-light text-navy font-semibold px-4 py-2.5 rounded">무료 상담 신청</a>
+        <div class="py-2.5 border-t border-white/10 flex items-center justify-between">
+          <span>Language:</span>
+          <select id="langSelectMobile" class="bg-navy-mid text-paper-soft text-xs border border-white/20 rounded px-2.5 py-1">
+            <option value="ko">한국어</option>
+            <option value="en">English</option>
+            <option value="zh">中文</option>
+            <option value="pt">Português (BR)</option>
+            <option value="vi">Tiếng Việt</option>
+            <option value="es">Español</option>
+            <option value="ar">العربية</option>
+            <option value="tr">Türkçe</option>
+            <option value="el">Ελληνικά</option>
+          </select>
+        </div>
+        <a href="#services" class="py-2.5 border-t border-white/10" data-i18n="nav_services">서비스</a>
+        <a href="#process" class="py-2.5 border-t border-white/10" data-i18n="nav_process">진행 과정</a>
+        <a href="#cases" class="py-2.5 border-t border-white/10" data-i18n="nav_cases">실적</a>
+        <a href="#faq" class="py-2.5 border-t border-white/10" data-i18n="nav_faq">자주 묻는 질문</a>
+        <a href="#contact" class="mt-2 inline-flex justify-center bg-brass-light text-navy font-semibold px-4 py-2.5 rounded" data-i18n="btn_free_consult">무료 상담 신청</a>
       </nav>
     </div>
   </div>
@@ -116,67 +143,80 @@
   <div class="max-w-6xl mx-auto px-6 md:px-10 pt-16 pb-20 md:pt-24 md:pb-28 grid md:grid-cols-[1.1fr_0.9fr] gap-14 items-center">
     <div>
       <p class="font-mono text-xs text-brass-light tracking-wide">EXPORT · IMPORT · MARKET ENTRY ADVISORY</p>
-      <p class="mt-1.5 text-xs text-paper/45">세계경제문화체육교류협회 (World Economy Culture &amp; Sports Exchange Association)</p>
-      <h1 class="font-serif text-4xl md:text-[3.2rem] leading-[1.15] mt-4 max-w-xl">
+      <p class="mt-1.5 text-xs text-paper/45" data-i18n="hero_org">세계경제문화체육교류협회 (World Economy Culture & Sports Exchange Association)</p>
+      <h1 class="font-serif text-4xl md:text-[3.2rem] leading-[1.15] mt-4 max-w-xl" data-i18n="hero_title">
         국경 너머, 가장 확실한 전략을 설계합니다
       </h1>
-      <p class="mt-6 text-paper/75 text-base md:text-lg leading-relaxed max-w-lg">
+      <p class="mt-6 text-paper/75 text-base md:text-lg leading-relaxed max-w-lg" data-i18n="hero_desc">
         수출 바이어 발굴부터 수입 통관, 해외 법인 설립까지. 세계경제문화체육교류협회(WECS Korea)가 해외 진출의 전 과정을 하나의 전략으로 연결해, 처음 국경을 넘는 기업도 흔들림 없이 나아가도록 돕습니다.
       </p>
       <div class="mt-9 flex flex-wrap items-center gap-4">
-        <a href="#contact" class="inline-flex items-center bg-brass-light text-navy font-semibold px-6 py-3.5 rounded hover:bg-white transition-colors">무료 상담 신청</a>
-        <a href="#services" class="inline-flex items-center border border-paper/30 px-6 py-3.5 rounded text-paper/90 hover:border-brass-light hover:text-brass-light transition-colors">서비스 살펴보기</a>
+        <a href="#contact" class="inline-flex items-center bg-brass-light text-navy font-semibold px-6 py-3.5 rounded hover:bg-white transition-colors" data-i18n="btn_free_consult">무료 상담 신청</a>
+        <a href="#services" class="inline-flex items-center border border-paper/30 px-6 py-3.5 rounded text-paper/90 hover:border-brass-light hover:text-brass-light transition-colors" data-i18n="btn_explore_services">서비스 살펴보기</a>
       </div>
       <div class="mt-12 grid grid-cols-3 gap-6 max-w-md border-t border-white/10 pt-6">
         <div>
           <p class="font-serif text-2xl text-white">340<span class="text-brass-light">+</span></p>
-          <p class="text-xs text-paper/60 mt-1">누적 컨설팅 기업</p>
+          <p class="text-xs text-paper/60 mt-1" data-i18n="stat_1">누적 컨설팅 기업</p>
         </div>
         <div>
           <p class="font-serif text-2xl text-white">27</p>
-          <p class="text-xs text-paper/60 mt-1">진출 지원 국가</p>
+          <p class="text-xs text-paper/60 mt-1" data-i18n="stat_2">진출 지원 국가</p>
         </div>
         <div>
           <p class="font-serif text-2xl text-white">92%</p>
-          <p class="text-xs text-paper/60 mt-1">고객 재의뢰율</p>
+          <p class="text-xs text-paper/60 mt-1" data-i18n="stat_3">고객 재의뢰율</p>
         </div>
       </div>
     </div>
 
-    <div class="bg-navy-mid/60 border border-white/10 rounded-lg p-6 md:p-7">
-      <p class="font-mono text-[11px] text-paper/50 mb-4">MARKET ENTRY REFERENCE — SEOUL OUTBOUND</p>
-      <svg viewBox="0 0 340 260" class="w-full h-auto" role="img" aria-label="서울에서 호치민, 타슈켄트, 상파울루, 로스앤젤레스로 이어지는 해외 진출 사례 다이어그램">
-        <g stroke="#3A4E62" stroke-width="1" opacity="0.5">
-          <line x1="0" y1="40" x2="340" y2="40"/>
-          <line x1="0" y1="110" x2="340" y2="110"/>
-          <line x1="0" y1="180" x2="340" y2="180"/>
+    <div class="bg-navy-mid/60 border border-white/10 rounded-lg p-6 md:p-7 relative overflow-hidden">
+      <p class="font-mono text-[11px] text-paper/50 mb-4">GLOBAL NETWORK & MARKET ENTRY REFERENCE</p>
+      <svg viewBox="0 0 800 450" class="w-full h-auto" role="img" aria-label="세계 지도 및 주요 거점 연결 경로">
+        <g fill="#213A52" stroke="#10202F" stroke-width="1" opacity="0.65">
+          <path d="M 120 100 Q 180 80 250 110 T 220 220 T 130 180 Z"/>
+          <path d="M 230 240 Q 280 260 260 380 T 210 320 Z"/>
+          <path d="M 400 90 Q 480 80 490 150 T 410 160 Z"/>
+          <path d="M 400 170 Q 480 180 460 300 T 390 230 Z"/>
+          <path d="M 500 90 Q 680 70 720 180 T 520 200 Z"/>
+          <path d="M 640 280 Q 720 280 710 360 T 630 330 Z"/>
         </g>
-        <circle cx="40" cy="230" r="5" fill="#E3B968"/>
-        <text x="52" y="234" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F7F4EC">SEOUL, KR</text>
 
-        <path class="route-line d1" d="M40 226 C 90 160, 130 100, 170 45" stroke="#E3B968" stroke-width="1.6" fill="none"/>
-        <circle class="route-dot" style="animation-delay:1.6s" cx="170" cy="45" r="4" fill="#F7F4EC"/>
-        <text x="180" y="48" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F7F4EC">HO CHI MINH</text>
-        <text x="180" y="60" font-family="IBM Plex Mono, monospace" font-size="9" fill="#8AA0B4">SOUTHEAST ASIA</text>
+        <g stroke="#3A4E62" stroke-width="0.8" opacity="0.3" stroke-dasharray="4 4">
+          <line x1="0" y1="112.5" x2="800" y2="112.5"/>
+          <line x1="0" y1="225" x2="800" y2="225"/>
+          <line x1="0" y1="337.5" x2="800" y2="337.5"/>
+          <line x1="200" y1="0" x2="200" y2="450"/>
+          <line x1="400" y1="0" x2="400" y2="450"/>
+          <line x1="600" y1="0" x2="600" y2="450"/>
+        </g>
 
-        <path class="route-line d2" d="M40 224 C 70 170, 90 110, 95 62" stroke="#E3B968" stroke-width="1.6" fill="none" opacity="0.85"/>
-        <circle class="route-dot" style="animation-delay:1.85s" cx="95" cy="62" r="4" fill="#F7F4EC"/>
-        <text x="4" y="52" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F7F4EC">TASHKENT</text>
-        <text x="4" y="65" font-family="IBM Plex Mono, monospace" font-size="9" fill="#8AA0B4">CENTRAL ASIA</text>
+        <circle cx="655" cy="155" r="6" fill="#E3B968"/>
+        <circle cx="655" cy="155" r="10" fill="none" stroke="#E3B968" stroke-width="1.5" opacity="0.6">
+          <animate attributeName="r" values="6;16" dur="2s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.8;0" dur="2s" repeatCount="indefinite"/>
+        </circle>
+        <text x="668" y="150" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="bold" fill="#F7F4EC">SEOUL (KR)</text>
 
-        <path class="route-line d3" d="M40 222 C 100 205, 180 190, 250 150" stroke="#E3B968" stroke-width="1.6" fill="none" opacity="0.75"/>
-        <circle class="route-dot" style="animation-delay:2.1s" cx="250" cy="150" r="4" fill="#F7F4EC"/>
-        <text x="258" y="147" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F7F4EC">SAO PAULO</text>
-        <text x="258" y="160" font-family="IBM Plex Mono, monospace" font-size="9" fill="#8AA0B4">SOUTH AMERICA</text>
+        <path class="route-line d1" d="M 655 155 Q 630 200 610 220" stroke="#E3B968" stroke-width="1.8" fill="none"/>
+        <circle class="route-dot" style="animation-delay:1.6s" cx="610" cy="220" r="4" fill="#F7F4EC"/>
+        <text x="620" y="225" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F7F4EC">HO CHI MINH</text>
 
-        <path class="route-line d4" d="M40 220 C 110 195, 200 130, 292 108" stroke="#E3B968" stroke-width="1.6" fill="none" opacity="0.65"/>
-        <circle class="route-dot" style="animation-delay:2.35s" cx="292" cy="108" r="4" fill="#F7F4EC"/>
-        <text x="222" y="97" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F7F4EC">LOS ANGELES</text>
-        <text x="222" y="123" font-family="IBM Plex Mono, monospace" font-size="9" fill="#8AA0B4">AMERICAS</text>
+        <path class="route-line d2" d="M 655 155 Q 580 130 535 150" stroke="#E3B968" stroke-width="1.8" fill="none" opacity="0.85"/>
+        <circle class="route-dot" style="animation-delay:1.85s" cx="535" cy="150" r="4" fill="#F7F4EC"/>
+        <text x="465" y="145" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F7F4EC">TASHKENT</text>
+
+        <path class="route-line d3" d="M 655 155 Q 450 350 260 320" stroke="#E3B968" stroke-width="1.8" fill="none" opacity="0.75"/>
+        <circle class="route-dot" style="animation-delay:2.1s" cx="260" cy="320" r="4" fill="#F7F4EC"/>
+        <text x="270" y="325" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F7F4EC">SAO PAULO</text>
+
+        <path class="route-line d4" d="M 655 155 Q 400 40 160 140" stroke="#E3B968" stroke-width="1.8" fill="none" opacity="0.65"/>
+        <circle class="route-dot" style="animation-delay:2.35s" cx="160" cy="140" r="4" fill="#F7F4EC"/>
+        <text x="80" y="135" font-family="IBM Plex Mono, monospace" font-size="10" fill="#F7F4EC">LOS ANGELES</text>
       </svg>
       <div class="mt-4 pt-4 border-t border-white/10 font-mono text-[11px] text-paper/45 flex justify-between">
         <span>REF. WECS-2026-EXP</span>
-        <span>4 MARKETS IN PROGRESS</span>
+        <span>GLOBAL ADVISORY NETWORK</span>
       </div>
     </div>
   </div>
@@ -186,19 +226,19 @@
   <div class="max-w-6xl mx-auto px-6 md:px-10 py-10 grid grid-cols-2 md:grid-cols-4 gap-6">
     <div>
       <p class="font-serif text-2xl text-navy">4.5개월</p>
-      <p class="text-sm text-ink/60 mt-1">평균 시장 진입 기간 단축</p>
+      <p class="text-sm text-ink/60 mt-1" data-i18n="highlight_1">평균 시장 진입 기간 단축</p>
     </div>
     <div>
       <p class="font-serif text-2xl text-navy">120건+</p>
-      <p class="text-sm text-ink/60 mt-1">해외 법인 설립 지원</p>
+      <p class="text-sm text-ink/60 mt-1" data-i18n="highlight_2">해외 법인 설립 지원</p>
     </div>
     <div>
       <p class="font-serif text-2xl text-navy">6개 대륙</p>
-      <p class="text-sm text-ink/60 mt-1">파트너 네트워크 보유</p>
+      <p class="text-sm text-ink/60 mt-1" data-i18n="highlight_3">파트너 네트워크 보유</p>
     </div>
     <div>
       <p class="font-serif text-2xl text-navy">15년</p>
-      <p class="text-sm text-ink/60 mt-1">무역·통관 실무 경력</p>
+      <p class="text-sm text-ink/60 mt-1" data-i18n="highlight_4">무역·통관 실무 경력</p>
     </div>
   </div>
 </section>
@@ -206,8 +246,8 @@
 <section id="services" class="bg-paper">
   <div class="max-w-6xl mx-auto px-6 md:px-10 py-20 md:py-24">
     <div class="max-w-lg">
-      <h2 class="font-serif text-3xl text-navy">필요한 순간에, 필요한 만큼</h2>
-      <p class="mt-4 text-ink/70 leading-relaxed">
+      <h2 class="font-serif text-3xl text-navy" data-i18n="services_title">필요한 순간에, 필요한 만큼</h2>
+      <p class="mt-4 text-ink/70 leading-relaxed" data-i18n="services_desc">
         수출 한 건의 서류 검토부터 해외 법인 설립 전 과정까지, 기업의 진출 단계에 맞춰 필요한 서비스만 선택해 진행할 수 있습니다.
       </p>
     </div>
@@ -216,249 +256,275 @@
       <div class="bg-paper-soft p-7">
         <div class="flex items-center gap-3">
           <span class="font-mono text-xs text-brass border border-brass/40 rounded px-1.5 py-0.5">EXP</span>
-          <h3 class="font-serif text-lg text-navy">수출 컨설팅</h3>
+          <h3 class="font-serif text-lg text-navy" data-i18n="s1_title">수출 컨설팅</h3>
         </div>
-        <p class="mt-3 text-sm text-ink/65 leading-relaxed">해외 바이어 발굴, 수출 서류·통관 대행, 무역보험 및 대금 회수 리스크 관리까지 지원합니다.</p>
+        <p class="mt-3 text-sm text-ink/65 leading-relaxed" data-i18n="s1_desc">해외 바이어 발굴, 수출 서류·통관 대행, 무역보험 및 대금 회수 리스크 관리까지 지원합니다.</p>
       </div>
       <div class="bg-paper-soft p-7">
         <div class="flex items-center gap-3">
           <span class="font-mono text-xs text-brass border border-brass/40 rounded px-1.5 py-0.5">IMP</span>
-          <h3 class="font-serif text-lg text-navy">수입 컨설팅</h3>
+          <h3 class="font-serif text-lg text-navy" data-i18n="s2_title">수입 컨설팅</h3>
         </div>
-        <p class="mt-3 text-sm text-ink/65 leading-relaxed">해외 소싱처 발굴, 관세율 분석, 통관·검역 대응, 원산지 관리까지 실무를 함께 처리합니다.</p>
+        <p class="mt-3 text-sm text-ink/65 leading-relaxed" data-i18n="s2_desc">해외 소싱처 발굴, 관세율 분석, 통관·검역 대응, 원산지 관리까지 실무를 함께 처리합니다.</p>
       </div>
       <div class="bg-paper-soft p-7">
         <div class="flex items-center gap-3">
           <span class="font-mono text-xs text-brass border border-brass/40 rounded px-1.5 py-0.5">ENT</span>
-          <h3 class="font-serif text-lg text-navy">해외 법인·진출</h3>
+          <h3 class="font-serif text-lg text-navy" data-i18n="s3_title">해외 법인·진출</h3>
         </div>
-        <p class="mt-3 text-sm text-ink/65 leading-relaxed">현지 법인·지사 설립, 진출 방식 결정, 인허가 취득까지 설립 전 과정을 대행합니다.</p>
+        <p class="mt-3 text-sm text-ink/65 leading-relaxed" data-i18n="s3_desc">현지 법인·지사 설립, 진출 방식 결정, 인허가 취득까지 설립 전 과정을 대행합니다.</p>
       </div>
       <div class="bg-paper-soft p-7">
         <div class="flex items-center gap-3">
           <span class="font-mono text-xs text-brass border border-brass/40 rounded px-1.5 py-0.5">MKT</span>
-          <h3 class="font-serif text-lg text-navy">시장조사·전략</h3>
+          <h3 class="font-serif text-lg text-navy" data-i18n="s4_title">시장조사·전략</h3>
         </div>
-        <p class="mt-3 text-sm text-ink/65 leading-relaxed">타깃 국가의 시장성과 경쟁 구도를 분석하고, 유통망과 진입 전략을 구체적으로 설계합니다.</p>
+        <p class="mt-3 text-sm text-ink/65 leading-relaxed" data-i18n="s4_desc">타깃 국가의 시장성과 경쟁 구도를 분석하고, 유통망과 진입 전략을 구체적으로 설계합니다.</p>
       </div>
       <div class="bg-paper-soft p-7">
         <div class="flex items-center gap-3">
           <span class="font-mono text-xs text-brass border border-brass/40 rounded px-1.5 py-0.5">DOC</span>
-          <h3 class="font-serif text-lg text-navy">무역서류·계약</h3>
+          <h3 class="font-serif text-lg text-navy" data-i18n="s5_title">무역서류·계약</h3>
         </div>
-        <p class="mt-3 text-sm text-ink/65 leading-relaxed">수출입 계약서 검토, 인코텀즈 자문, 원산지증명서 등 필수 서류 작성을 대행합니다.</p>
+        <p class="mt-3 text-sm text-ink/65 leading-relaxed" data-i18n="s5_desc">수출입 계약서 검토, 인코텀즈 자문, 원산지증명서 등 필수 서류 작성을 대행합니다.</p>
       </div>
       <div class="bg-paper-soft p-7">
         <div class="flex items-center gap-3">
           <span class="font-mono text-xs text-brass border border-brass/40 rounded px-1.5 py-0.5">PTN</span>
-          <h3 class="font-serif text-lg text-navy">해외 파트너 매칭</h3>
+          <h3 class="font-serif text-lg text-navy" data-i18n="s6_title">해외 파트너 매칭</h3>
         </div>
-        <p class="mt-3 text-sm text-ink/65 leading-relaxed">현지 에이전트·유통사를 발굴하고 실사한 뒤, 계약 협상까지 곁에서 지원합니다.</p>
+        <p class="mt-3 text-sm text-ink/65 leading-relaxed" data-i18n="s6_desc">현지 에이전트·유통사를 발굴하고 실사한 뒤, 계약 협상까지 곁에서 지원합니다.</p>
       </div>
     </div>
   </div>
 </section>
-
-<section id="process" class="bg-navy text-paper-soft">
-  <div class="max-w-6xl mx-auto px-6 md:px-10 py-20 md:py-24">
-    <div class="max-w-lg">
-      <h2 class="font-serif text-3xl">다섯 단계로 완성되는 진출 전략</h2>
-      <p class="mt-4 text-paper/65 leading-relaxed">
-        상담부터 사후 관리까지, 정해진 순서를 따라 진행되기 때문에 다음 단계가 언제나 명확합니다.
-      </p>
-    </div>
-
-    <div class="mt-14 grid md:grid-cols-5 gap-8 md:gap-4 relative">
-      <div class="hidden md:block absolute top-5 left-[10%] right-[10%] h-px bg-white/15"></div>
-
-      <div class="relative">
-        <div class="w-10 h-10 rounded-full bg-navy border-2 border-brass-light flex items-center justify-center font-mono text-sm text-brass-light">1</div>
-        <h3 class="font-serif text-base mt-4">초기 상담</h3>
-        <p class="text-sm text-paper/60 mt-2 leading-relaxed">사업 현황과 목표 국가, 예상 일정을 함께 확인합니다.</p>
-      </div>
-      <div class="relative">
-        <div class="w-10 h-10 rounded-full bg-navy border-2 border-brass-light flex items-center justify-center font-mono text-sm text-brass-light">2</div>
-        <h3 class="font-serif text-base mt-4">시장·리스크 진단</h3>
-        <p class="text-sm text-paper/60 mt-2 leading-relaxed">타깃 시장을 조사하고 리스크 분석 보고서를 제공합니다.</p>
-      </div>
-      <div class="relative">
-        <div class="w-10 h-10 rounded-full bg-navy border-2 border-brass-light flex items-center justify-center font-mono text-sm text-brass-light">3</div>
-        <h3 class="font-serif text-base mt-4">전략 수립</h3>
-        <p class="text-sm text-paper/60 mt-2 leading-relaxed">수출·법인·파트너십 중 방식을 정하고 실행 로드맵을 설계합니다.</p>
-      </div>
-      <div class="relative">
-        <div class="w-10 h-10 rounded-full bg-navy border-2 border-brass-light flex items-center justify-center font-mono text-sm text-brass-light">4</div>
-        <h3 class="font-serif text-base mt-4">실행 지원</h3>
-        <p class="text-sm text-paper/60 mt-2 leading-relaxed">서류, 통관, 법인 설립 등 실무를 직접 대행합니다.</p>
-      </div>
-      <div class="relative">
-        <div class="w-10 h-10 rounded-full bg-navy border-2 border-brass-light flex items-center justify-center font-mono text-sm text-brass-light">5</div>
-        <h3 class="font-serif text-base mt-4">사후 관리</h3>
-        <p class="text-sm text-paper/60 mt-2 leading-relaxed">정기 리포트와 리스크 모니터링으로 진출 이후를 지킵니다.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="cases" class="bg-paper">
-  <div class="max-w-6xl mx-auto px-6 md:px-10 py-20 md:py-24">
-    <div class="max-w-lg">
-      <h2 class="font-serif text-3xl text-navy">먼저 진출한 기업들의 이야기</h2>
-      <p class="mt-4 text-ink/70 leading-relaxed">업종과 목적지는 다르지만, 같은 방식으로 진출 리스크를 줄였습니다.</p>
-    </div>
-
-    <div class="mt-12 grid md:grid-cols-3 gap-8">
-      <div class="border-t-2 border-navy pt-5">
-        <p class="font-mono text-xs text-brass">CASE — COSMETICS / VIETNAM</p>
-        <p class="mt-3 font-serif text-lg text-navy leading-snug">화장품 제조사, 베트남 수출 첫해 매출 12억 원 달성</p>
-        <p class="mt-3 text-sm text-ink/65 leading-relaxed">현지 바이어 발굴과 통관 서류 정비를 동시에 진행해, 계약 체결까지 걸리는 시간을 절반으로 줄였습니다.</p>
-      </div>
-      <div class="border-t-2 border-navy pt-5">
-        <p class="font-mono text-xs text-brass">CASE — AUTO PARTS / POLAND</p>
-        <p class="mt-3 font-serif text-lg text-navy leading-snug">자동차 부품사, 폴란드 현지 법인 4개월 만에 설립</p>
-        <p class="mt-3 text-sm text-ink/65 leading-relaxed">현지 인허가 절차를 사전에 정리해, 통상 8개월 걸리던 법인 설립 기간을 단축했습니다.</p>
-      </div>
-      <div class="border-t-2 border-navy pt-5">
-        <p class="font-mono text-xs text-brass">CASE — FOOD / MIDDLE EAST</p>
-        <p class="mt-3 font-serif text-lg text-navy leading-snug">식품 유통사, 중동 수입 규제 대응으로 통관 지연 해소</p>
-        <p class="mt-3 text-sm text-ink/65 leading-relaxed">할랄 인증과 라벨링 규정을 사전 검토해 반복되던 통관 보류 문제를 해결했습니다.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="faq" class="bg-paper-soft border-t border-paper-line">
-  <div class="max-w-6xl mx-auto px-6 md:px-10 py-20 md:py-24">
-    <div class="grid md:grid-cols-[0.8fr_1.2fr] gap-12">
-      <div>
-        <h2 class="font-serif text-3xl text-navy">자주 묻는 질문</h2>
-        <p class="mt-4 text-ink/70 leading-relaxed">더 궁금한 점은 상담 신청 후 담당 컨설턴트에게 바로 물어보실 수 있습니다.</p>
-      </div>
-
-      <div class="divide-y divide-paper-line border-t border-b border-paper-line">
-        <div class="accordion-item py-1">
-          <button class="faq-trigger w-full flex items-center justify-between text-left py-4" aria-expanded="false">
-            <span class="font-medium text-navy pr-4">컨설팅 비용은 어떻게 책정되나요?</span>
-            <svg class="chevron shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A6702A" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="accordion-panel">
-            <p class="pb-5 pr-8 text-sm text-ink/65 leading-relaxed">진출 국가, 업종, 필요한 서비스 범위에 따라 견적이 달라집니다. 초기 상담에서 현황을 파악한 뒤 항목별 견적서를 제공해 드립니다.</p>
-          </div>
-        </div>
-        <div class="accordion-item py-1">
-          <button class="faq-trigger w-full flex items-center justify-between text-left py-4" aria-expanded="false">
-            <span class="font-medium text-navy pr-4">특정 국가나 업종에 특화되어 있나요?</span>
-            <svg class="chevron shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A6702A" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="accordion-panel">
-            <p class="pb-5 pr-8 text-sm text-ink/65 leading-relaxed">동남아, 유럽, 중동 등 27개국 네트워크를 보유하고 있으며 제조, 식품, 뷰티, 부품 등 업종별 담당 컨설턴트가 배정됩니다.</p>
-          </div>
-        </div>
-        <div class="accordion-item py-1">
-          <button class="faq-trigger w-full flex items-center justify-between text-left py-4" aria-expanded="false">
-            <span class="font-medium text-navy pr-4">계약 전에 무료 상담이 가능한가요?</span>
-            <svg class="chevron shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A6702A" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="accordion-panel">
-            <p class="pb-5 pr-8 text-sm text-ink/65 leading-relaxed">네, 첫 상담은 무료로 진행됩니다. 사업 현황과 목표를 공유해 주시면 진출 방향에 대한 초기 의견을 드립니다.</p>
-          </div>
-        </div>
-        <div class="accordion-item py-1">
-          <button class="faq-trigger w-full flex items-center justify-between text-left py-4" aria-expanded="false">
-            <span class="font-medium text-navy pr-4">소규모 기업도 지원받을 수 있나요?</span>
-            <svg class="chevron shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A6702A" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="accordion-panel">
-            <p class="pb-5 pr-8 text-sm text-ink/65 leading-relaxed">가능합니다. 소규모 기업을 위해 서류 대행 등 필요한 항목만 선택하는 부분 컨설팅도 제공합니다.</p>
-          </div>
-        </div>
-        <div class="accordion-item py-1">
-          <button class="faq-trigger w-full flex items-center justify-between text-left py-4" aria-expanded="false">
-            <span class="font-medium text-navy pr-4">통관, 서류 같은 실무 대행까지 맡길 수 있나요?</span>
-            <svg class="chevron shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A6702A" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="accordion-panel">
-            <p class="pb-5 pr-8 text-sm text-ink/65 leading-relaxed">네, 계약서 검토와 통관 서류 작성, 원산지증명서 발급 등 실무 대행까지 함께 진행할 수 있습니다.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="contact" class="bg-navy text-paper-soft">
-  <div class="max-w-6xl mx-auto px-6 md:px-10 py-20 md:py-24 grid md:grid-cols-[1fr_1fr] gap-14 items-start">
-    <div>
-      <h2 class="font-serif text-3xl">첫 전략, 지금 함께 설계합니다</h2>
-      <p class="mt-4 text-paper/65 leading-relaxed max-w-md">
-        전화나 이메일로 연락 주시면 사업 현황과 목표 국가를 먼저 들은 뒤, 1영업일 이내에 담당 컨설턴트가 다시 연락드립니다.
-      </p>
-      <div class="mt-10 space-y-3 font-mono text-sm text-paper/55">
-        <p>TEL &nbsp;&nbsp; 02-749-5086</p>
-        <p>FAX &nbsp;&nbsp; 02-749-5086</p>
-        <p>M &nbsp;&nbsp;&nbsp;&nbsp; 010-9077-4288</p>
-        <p>MAIL &nbsp; leeks566@naver.com</p>
-        <p>ADDR &nbsp; 서울특별시 용산구 한남대로 150-9, 베트남대사관무역부 1층 (04417)</p>
-      </div>
-    </div>
-
-    <div class="bg-navy-mid/50 border border-white/10 rounded-lg p-6 md:p-8">
-      <p class="font-mono text-xs text-brass-light">CONSULTING AREAS</p>
-      <ul class="mt-4 divide-y divide-white/10 text-sm text-paper/75">
-        <li class="py-3">수출 컨설팅</li>
-        <li class="py-3">수입 컨설팅</li>
-        <li class="py-3">해외 법인·진출</li>
-        <li class="py-3">시장조사·전략</li>
-        <li class="py-3">무역서류·계약</li>
-        <li class="py-3">해외 파트너 매칭</li>
-      </ul>
-      <a href="tel:02-749-5086" class="mt-6 block text-center w-full bg-brass-light text-navy font-semibold py-3 rounded hover:bg-white transition-colors">전화로 상담하기</a>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<footer class="bg-navy-deep text-paper/50 border-t border-white/10">
-  <div class="max-w-6xl mx-auto px-6 md:px-10 py-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
-    <div class="flex items-center gap-2">
-      <svg width="18" height="18" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="4" fill="#E3B968"/><path d="M6 22 L16 9 L26 22" stroke="#10202F" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span class="font-serif text-sm text-paper/70">WECS KOREA · 세계경제문화체육교류협회</span>
-    </div>
-    <p class="text-xs">서울특별시 용산구 한남대로 150-9, 베트남대사관무역부 1층 (04417) · 회장 이군식</p>
-    <p class="text-xs">© 2026 World Economy Culture &amp; Sports Exchange Association. All rights reserved.</p>
-  </div>
-</footer>
 
 <script>
+  const translations = {
+    ko: {
+      meta_title: "세계경제문화체육교류협회(WECS Korea) | 해외 수출입·사업 진출 컨설팅",
+      skip_to_content: "본문으로 건너뛰기",
+      nav_services: "서비스", nav_process: "진행 과정", nav_cases: "실적", nav_faq: "자주 묻는 질문",
+      btn_free_consult: "무료 상담 신청", btn_explore_services: "서비스 살펴보기",
+      hero_org: "세계경제문화체육교류협회 (World Economy Culture & Sports Exchange Association)",
+      hero_title: "국경 너머, 가장 확실한 전략을 설계합니다",
+      hero_desc: "수출 바이어 발굴부터 수입 통관, 해외 법인 설립까지. 세계경제문화체육교류협회(WECS Korea)가 해외 진출의 전 과정을 하나의 전략으로 연결합니다.",
+      stat_1: "누적 컨설팅 기업", stat_2: "진출 지원 국가", stat_3: "고객 재의뢰율",
+      highlight_1: "평균 시장 진입 기간 단축", highlight_2: "해외 법인 설립 지원", highlight_3: "파트너 네트워크 보유", highlight_4: "무역·통관 실무 경력",
+      services_title: "필요한 순간에, 필요한 만큼",
+      services_desc: "수출 한 건의 서류 검토부터 해외 법인 설립 전 과정까지, 기업의 진출 단계에 맞춰 필요한 서비스만 선택해 진행할 수 있습니다.",
+      s1_title: "수출 컨설팅", s1_desc: "해외 바이어 발굴, 수출 서류·통관 대행, 무역보험 및 대금 회수 리스크 관리까지 지원합니다.",
+      s2_title: "수입 컨설팅", s2_desc: "해외 소싱처 발굴, 관세율 분석, 통관·검역 대응, 원산지 관리까지 실무를 함께 처리합니다.",
+      s3_title: "해외 법인·진출", s3_desc: "현지 법인·지사 설립, 진출 방식 결정, 인허가 취득까지 설립 전 과정을 대행합니다.",
+      s4_title: "시장조사·전략", s4_desc: "타깃 국가의 시장성과 경쟁 구도를 분석하고, 유통망과 진입 전략을 구체적으로 설계합니다.",
+      s5_title: "무역서류·계약", s5_desc: "수출입 계약서 검토, 인코텀즈 자문, 원산지증명서 등 필수 서류 작성을 대행합니다.",
+      s6_title: "해외 파트너 매칭", s6_desc: "현지 에이전트·유통사를 발굴하고 실사한 뒤, 계약 협상까지 곁에서 지원합니다."
+    },
+    en: {
+      meta_title: "WECS Korea | Global Import, Export & Expansion Advisory",
+      skip_to_content: "Skip to Content",
+      nav_services: "Services", nav_process: "Process", nav_cases: "Cases", nav_faq: "FAQ",
+      btn_free_consult: "Free Consultation", btn_explore_services: "Explore Services",
+      hero_org: "World Economy Culture & Sports Exchange Association",
+      hero_title: "Designing Precision Strategies Beyond Borders",
+      hero_desc: "From buyer matching to customs clearance and overseas incorporation, WECS Korea connects all stages of global expansion into a unified strategy.",
+      stat_1: "Clients Consulted", stat_2: "Target Countries", stat_3: "Retention Rate",
+      highlight_1: "Faster Time-to-Market", highlight_2: "Entity Establishments", highlight_3: "Continental Network", highlight_4: "Years Experience",
+      services_title: "Tailored Support for Every Stage",
+      services_desc: "Select only the advisory services you need, from single document reviews to full global corporate setups.",
+      s1_title: "Export Advisory", s1_desc: "Buyer sourcing, export document prep, customs clearance, and trade credit risk management.",
+      s2_title: "Import Advisory", s2_desc: "Global sourcing, tariff analysis, quarantine compliance, and origin management.",
+      s3_title: "Global Entity Setup", s3_desc: "End-to-end management of overseas branch or subsidiary establishment and licensing.",
+      s4_title: "Market Intelligence", s4_desc: "In-depth target market research, competitive analysis, and entry route mapping.",
+      s5_title: "Trade Documentation", s5_desc: "Review of trade contracts, Incoterms consulting, and Certificate of Origin processing.",
+      s6_title: "Partner Matching", s6_desc: "Vetting local agents and distributors, followed by hands-on contract negotiation support."
+    },
+    zh: {
+      meta_title: "世界经济文化体育交流协会(WECS Korea) | 海外进出口与拓展咨询",
+      skip_to_content: "跳转至正文",
+      nav_services: "服务", nav_process: "流程", nav_cases: "案例", nav_faq: "常见问题",
+      btn_free_consult: "申请免费咨询", btn_explore_services: "查看服务",
+      hero_org: "世界经济文化体育交流协会 (WECS Korea)",
+      hero_title: "跨越国界，为您设计最稳健的出海策略",
+      hero_desc: "从买家匹配、进出口报关到设立海外法人，WECS Korea将全球化进程整合成一套系统化战略。",
+      stat_1: "累计服务企业", stat_2: "覆盖国家/地区", stat_3: "客户复购率",
+      highlight_1: "缩短市场进入周期", highlight_2: "海外法人设立", highlight_3: "全球合作网络", highlight_4: "丰富外贸实务经验",
+      services_title: "按需定制，精准赋能",
+      services_desc: "根据企业发展阶段，灵活选择从单项单证审核到海外分公司设立的全套咨询服务。",
+      s1_title: "出口咨询", s1_desc: "匹配海外买家、代理出口报关、管理收汇风险及贸易保险。",
+      s2_title: "进口咨询", s2_desc: "海外货源开发、关税税率分析、清关与检验检疫合规。",
+      s3_title: "海外法人设立", s3_desc: "代理海外子公司/分公司设立、合规许可及运营落地。",
+      s4_title: "市场调研与策略", s4_desc: "深入分析目标市场竞争格局，规划渠道与落地路径。",
+      s5_title: "贸易合同与单证", s5_desc: "审核进出口合同、Incoterms条款咨询、原产地证明代办。",
+      s6_title: "渠道伙伴匹配", s6_desc: "筛选并实地考察当地代理商/经销商，全程协助合同谈判。"
+    },
+    pt: {
+      meta_title: "WECS Korea | Consultoria em Exportação, Importação e Expansão Global",
+      skip_to_content: "Ir para o conteúdo",
+      nav_services: "Serviços", nav_process: "Processo", nav_cases: "Casos", nav_faq: "FAQ",
+      btn_free_consult: "Consulta Gratuita", btn_explore_services: "Ver Serviços",
+      hero_org: "Associação de Intercâmbio Econômico, Cultural e Esportivo Mundial",
+      hero_title: "Desenhando estratégias sólidas além das fronteiras",
+      hero_desc: "Da prospecção de compradores ao desembaraço aduaneiro e abertura de filiais internacionais. A WECS Korea conecta todas as etapas da expansão.",
+      stat_1: "Empresas Atendidas", stat_2: "Países de Atuação", stat_3: "Taxa de Retenção",
+      highlight_1: "Redução no tempo de entrada", highlight_2: "Aberturas de Empresas", highlight_3: "Rede Global de Parceiros", highlight_4: "Anos de Experiência",
+      services_title: "Suporte sob medida no momento certo",
+      services_desc: "Escolha apenas os serviços necessários para o momento do seu negócio, desde análises pontuais até a abertura completa de filiais.",
+      s1_title: "Consultoria em Exportação", s1_desc: "Prospecção de compradores, documentação, desembaraço e gestão de riscos.",
+      s2_title: "Consultoria em Importação", s2_desc: "Sourcing internacional, análise tarifária e conformidade aduaneira.",
+      s3_title: "Abertura de Empresas", s3_desc: "Gestão completa para criação de subsidiárias e obtenção de licenças.",
+      s4_title: "Inteligência de Mercado", s4_desc: "Análise de concorrência e desenho de estratégias de canais de distribuição.",
+      s5_title: "Contratos e Documentos", s5_desc: "Análise de contratos internacionais, Incoterms e Certificados de Origem.",
+      s6_title: "Parcerias Estratégicas", s6_desc: "Identificação e validação de distribuidores locais e apoio em negociações."
+    },
+    vi: {
+      meta_title: "WECS Korea | Tư vấn Xuất Nhập Khẩu & Đầu tư Nước ngoài",
+      skip_to_content: "Chuyển đến nội dung",
+      nav_services: "Dịch vụ", nav_process: "Quy trình", nav_cases: "Thành tựu", nav_faq: "Hỏi đáp",
+      btn_free_consult: "Đăng ký Tư vấn Miễn phí", btn_explore_services: "Xem Dịch vụ",
+      hero_org: "Hiệp hội Giao lưu Kinh tế, Văn hóa & Thể thao Thế giới",
+      hero_title: "Thiết kế chiến lược vươn tầm quốc tế vững chắc",
+      hero_desc: "Từ tìm kiếm đối tác, thông quan xuất nhập khẩu đến thành lập pháp nhân tại nước ngoài. WECS Korea đồng hành cùng doanh nghiệp trong mọi giai đoạn.",
+      stat_1: "Doanh nghiệp tư vấn", stat_2: "Quốc gia hỗ trợ", stat_3: "Tỷ lệ tái hợp tác",
+      highlight_1: "Rút ngắn thời gian thâm nhập", highlight_2: "Thành lập pháp nhân", highlight_3: "Mạng lưới toàn cầu", highlight_4: "Năm kinh nghiệm",
+      services_title: "Giải pháp linh hoạt theo nhu cầu",
+      services_desc: "Lựa chọn dịch vụ phù hợp theo từng giai đoạn phát triển của doanh nghiệp.",
+      s1_title: "Tư vấn Xuất khẩu", s1_desc: "Tìm kiếm người mua, xử lý thủ tục hải quan và quản trị rủi ro thanh toán.",
+      s2_title: "Tư vấn Nhập khẩu", s2_desc: "Tìm kiếm nguồn hàng, phân tích thuế quan và kiểm định chất lượng.",
+      s3_title: "Thành lập Pháp nhân", s3_desc: "Tư vấn và thực hiện thủ tục mở công ty, chi nhánh tại thị trường nước ngoài.",
+      s4_title: "Nghiên cứu Thị trường", s4_desc: "Phân tích đối thủ cạnh tranh và lập chiến lược kênh phân phối.",
+      s5_title: "Hợp đồng & Chứng từ", s5_desc: "Rà soát hợp đồng thương mại, Incoterms và chứng nhận xuất xứ (C/O).",
+      s6_title: "Kết nối Đối tác", s6_desc: "Sàng lọc đại lý, nhà phân phối địa phương và hỗ trợ đàm phán hợp đồng."
+    },
+    es: {
+      meta_title: "WECS Korea | Consultoría de Comercio Exterior y Expansión Global",
+      skip_to_content: "Saltar al contenido",
+      nav_services: "Servicios", nav_process: "Proceso", nav_cases: "Casos", nav_faq: "Preguntas",
+      btn_free_consult: "Consulta Gratuita", btn_explore_services: "Explorar Servicios",
+      hero_org: "Asociación Mundial de Intercambio Económico, Cultural y Deportivo",
+      hero_title: "Estrategias precisas para cruzar fronteras",
+      hero_desc: "Desde la búsqueda de compradores hasta el despacho aduanero y la constitución de empresas en el extranjero.",
+      stat_1: "Empresas Asesoradas", stat_2: "Países de Destino", stat_3: "Tasa de Retención",
+      highlight_1: "Reducción de tiempo de entrada", highlight_2: "Constitución de Empresas", highlight_3: "Red de Socios", highlight_4: "Años de Experiencia",
+      services_title: "Soluciones a la medida de su empresa",
+      services_desc: "Elija exactamente los servicios que requiere para cada fase de su proyecto de expansión internacional.",
+      s1_title: "Consultoría de Exportación", s1_desc: "Búsqueda de compradores, gestión documental y mitigación de riesgos comerciales.",
+      s2_title: "Consultoría de Importación", s2_desc: "Búsqueda de proveedores globales, análisis arancelario y cumplimiento aduanero.",
+      s3_title: "Constitución de Empresas", s3_desc: "Gestión integral para el establecimiento de filiales y obtención de licencias.",
+      s4_title: "Estudios de Mercado", s4_desc: "Análisis competitivo y diseño de rutas de acceso al mercado objetivo.",
+      s5_title: "Contratos y Documentación", s5_desc: "Revisión de contratos internacionales, Incoterms y Certificados de Origen.",
+      s6_title: "Conexión de Socios", s6_desc: "Evaluación de distribuidores locales y soporte integral en negociaciones."
+    },
+    ar: {
+      meta_title: "WECS Korea | استشارات التصدير والاستيراد والتوسع العالمي",
+      skip_to_content: "الانتقال إلى المحتوى",
+      nav_services: "الخدمات", nav_process: "خطوات العمل", nav_cases: "الإنجازات", nav_faq: "الأسئلة الشائعة",
+      btn_free_consult: "طلب استشارة مجانية", btn_explore_services: "استكشف الخدمات",
+      hero_org: "جمعية التبادل الاقتصادي والثقافي والرياضي العالمي",
+      hero_title: "تصميم استراتيجيات دقيقة لتجاوز الحدود",
+      hero_desc: "من إيجاد المشترين إلى التخليص الجمركي وتأسيس الشركات في الخارج. نربط جميع مراحل توسعك استراتيجياً.",
+      stat_1: "شركة استشارية", stat_2: "دولة مستهدفة", stat_3: "نسبة إعادة التكليف",
+      highlight_1: "تسريع الدخول للسوق", highlight_2: "تأسيس شركات دولية", highlight_3: "شبكة شركاء عالمية", highlight_4: "خبرة عملية تجارية",
+      services_title: "دعم مخصص وفق احتياجاتك",
+      services_desc: "اختر الخدمات التي تحتاجها فقط وفقاً لمرحلة توسع عملك.",
+      s1_title: "استشارات التصدير", s1_desc: "إيجاد المشترين، إعداد مستندات التصدير، وإدارة مخاطر التحصيل.",
+      s2_title: "استشارات الاستيراد", s2_desc: "البحث عن الموردين، تحليل التعريفات الجمركية، والامتثال للقيود.",
+      s3_title: "تأسيس الشركات الخارجية", s3_desc: "إدارة شاملة لتأسيس الفروع والحصول على التراخيص الرسمية.",
+      s4_title: "بحوث السوق والاستراتيجية", s4_desc: "تحليل المنافسين وتصميم شبكات التوزيع ومسارات الدخول.",
+      s5_title: "العقود والمستندات", s5_desc: "مراجعة العقود الدولية، استشارات Incoterms، وإصدار شهادات المنشأ.",
+      s6_title: "مطابقة الشركاء", s6_desc: "تقييم الوكلاء والموزعين المحليين ودعم المفاوضات."
+    },
+    tr: {
+      meta_title: "WECS Korea | Küresel İhracat, İthalat ve Danışmanlık",
+      skip_to_content: "İçeriğe Atla",
+      nav_services: "Hizmetler", nav_process: "Süreç", nav_cases: "Başarılar", nav_faq: "SSS",
+      btn_free_consult: "Ücretsiz Danışmanlık", btn_explore_services: "Hizmetleri İncele",
+      hero_org: "Dünya Ekonomi Kültür ve Spor Değişim Derneği",
+      hero_title: "Sınırların Ötesinde Hassas Stratejiler Tasarlıyoruz",
+      hero_desc: "Alıcı bulmadan gümrük lemesine ve yurt dışı şirket kuruluşuna kadar tüm süreçleri tek bir stratejide birleştiriyoruz.",
+      stat_1: "Danışmanlık Verilen Şirket", stat_2: "Desteklenen Ülke", stat_3: "Müşteri Müşteri Oranı",
+      highlight_1: "Pazara Hızlı Giriş", highlight_2: "Şirket Kuruluşu", highlight_3: "Küresel Ortak Ağı", highlight_4: "Yıllık Tecrübe",
+      services_title: "İhtiyacınıza Özel Çözümler",
+      services_desc: "İşletmenizin ihtiyacına göre belge incelemesinden tam kapsamlı şirket kurulumuna kadar seçim yapın.",
+      s1_title: "İhracat Danışmanlığı", s1_desc: "Alıcı bulma, gümrük evrakları ve ödeme risk yönetimi.",
+      s2_title: "İthalat Danışmanlığı", s2_desc: "Tedarikçi bulma, vergi analizi ve gümrük uyumluluğu.",
+      s3_title: "Yurt Dışı Şirket Kuruluşu", s3_desc: "Şube ve şirket kurulumu ile lisans alma süreçlerinin yönetimi.",
+      s4_title: "Pazar Araştırması", s4_desc: "Rekabet analizi ve dağıtım kanalları stratejisi.",
+      s5_title: "Ticari Sözleşmeler", s5_desc: "Sözleşme incelemeleri, Incoterms ve Menşe Şahadetnamesi.",
+      s6_title: "Ortak Eşleştirme", s6_desc: "Yerel acente ve distribütör tespiti ile müzakere desteği."
+    },
+    el: {
+      meta_title: "WECS Korea | Συμβουλευτική Εξαγωγών, Εισαγωγών & Διεθνούς Ανάπτυξης",
+      skip_to_content: "Μετάβαση στο περιεχόμενο",
+      nav_services: "Υπηρεσίες", nav_process: "Διαδικασία", nav_cases: "Έργα", nav_faq: "Συχνές Ερωτήσεις",
+      btn_free_consult: "Δωρεάν Συμβουλευτική", btn_explore_services: "Δείτε τις Υπηρεσίες",
+      hero_org: "Παγκόσμιος Σύνδεσμος Οικονομικών, Πολιτιστικών & Αθλητικών Ανταλλαγών",
+      hero_title: "Σχεδιάζοντας Στρατηγικές Ακρίβειας Πέρα από τα Σύνορα",
+      hero_desc: "Από την εύρεση αγοραστών έως τον εκτελωνισμό και την ίδρυση εταιρειών στο εξωτερικό, συνδέουμε κάθε στάδιο σε μία στρατηγική.",
+      stat_1: "Εταιρείες", stat_2: "Χώρες", stat_3: "Ποσοστό Επαναφοράς",
+      highlight_1: "Ταχύτερη Είσοδος στην Αγορά", highlight_2: "Ιδρύσεις Εταιρειών", highlight_3: "Παγκόσμιο Δίκτυο", highlight_4: "Χρόνια Εμπειρίας",
+      services_title: "Προσαρμοσμένη Υποστήριξη",
+      services_desc: "Επιλέξτε τις υπηρεσίες που ταιριάζουν στο στάδιο της επιχείρησής σας.",
+      s1_title: "Συμβουλευτική Εξαγωγών", s1_desc: "Εύρεση αγοραστών, τακτοποίηση εγγράφων και διαχείριση κινδύνου.",
+      s2_title: "Συμβουλευτική Εισαγωγών", s2_desc: "Αναζήτηση προμηθευτών, ανάλυση δασμών και τελωνειακή συμμόρφωση.",
+      s3_title: "Ίδρυση Εταιρειών", s3_desc: "Πλήρης διαχείριση ίδρυσης υποκαταστημάτων και αδειοδοτήσεων.",
+      s4_title: "Έρευνα Αγοράς", s4_desc: "Ανάλυση ανταγωνισμού και σχεδιασμός δικτύων διανομής.",
+      s5_title: "Εμπορικά Έγγραφα", s5_desc: "Έλεγχος συμβάσεων, Incoterms και Πιστοποιητικά Προέλευσης.",
+      s6_title: "Εύρεση Συνεργατών", s6_desc: "Αξιολόγηση τοπικών αντιπροσώπων και υποστήριξη διαπραγματεύσεων."
+    }
+  };
+
+  function changeLanguage(lang) {
+    const data = translations[lang] || translations['ko'];
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if (data[key]) {
+        if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+          el.placeholder = data[key];
+        } else {
+          el.textContent = data[key];
+        }
+      }
+    });
+
+    // RTL (Right-To-Left) 적용 (아랍어 지원)
+    if (lang === 'ar') {
+      document.documentElement.setAttribute('dir', 'rtl');
+    } else {
+      document.documentElement.removeAttribute('dir');
+    }
+  }
+
+  const langSelect = document.getElementById('langSelect');
+  const langSelectMobile = document.getElementById('langSelectMobile');
+
+  langSelect.addEventListener('change', (e) => {
+    const lang = e.target.value;
+    langSelectMobile.value = lang;
+    changeLanguage(lang);
+  });
+
+  langSelectMobile.addEventListener('change', (e) => {
+    const lang = e.target.value;
+    langSelect.value = lang;
+    changeLanguage(lang);
+  });
+
+  // UI Event Handlers
   const menuBtn = document.getElementById('menuBtn');
   const mobileMenu = document.getElementById('mobileMenu');
   const iconOpen = document.getElementById('menuIconOpen');
   const iconClose = document.getElementById('menuIconClose');
+
   menuBtn.addEventListener('click', () => {
     const isOpen = mobileMenu.classList.toggle('is-open');
     menuBtn.setAttribute('aria-expanded', String(isOpen));
     iconOpen.classList.toggle('hidden', isOpen);
     iconClose.classList.toggle('hidden', !isOpen);
   });
-  mobileMenu.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-      mobileMenu.classList.remove('is-open');
-      menuBtn.setAttribute('aria-expanded', 'false');
-      iconOpen.classList.remove('hidden');
-      iconClose.classList.add('hidden');
-    });
-  });
-
-  document.querySelectorAll('.faq-trigger').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const item = btn.closest('.accordion-item');
-      const nowOpen = !item.classList.contains('is-open');
-      item.classList.toggle('is-open');
-      btn.setAttribute('aria-expanded', String(nowOpen));
-    });
-  });
 </script>
 
 </body>
 </html>
+
+```
